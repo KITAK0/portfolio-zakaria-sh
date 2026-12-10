@@ -1,0 +1,177 @@
+{
+  "morholidays-bresil-carnaval-11-jours": {
+    "slug": "morholidays-bresil-carnaval-11-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAABwBgCdASoYABgAPu1urlIppiQiqAgBMB2JZACsMs3ggGfcZ4DbWYdcSoc67Er5P/M5L5VPNn0pH/88IwAA8Uf7/snOBxkgO9euRu/aik7krali1x/D6zmjWWFKlHR7BAk51VRhuegPTS/sEcYhZVmo7VEyNFtDCfDoOkvtsulDXvzSrr+3wG3f4powMjufpZ5tQ1DNY4KVW/3avpbt+W3Iu7Bx38dXLtjpPpTduZutMuN8e0u0MdfPuQKlemwdpHRAL9akiY7IkEeM5dL2kTQp4oMTg/V1nb4aoyXUexhrpDNjVljX821PJBqeiXqQL3b7iVJDZIFSflgJx6z73KroLow61F/85Z0igAzXgkAAAA==",
+    "blurFile": "/work/creatives/morholidays-bresil-carnaval-11-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-bresil-carnaval-11-jours-480.avif",
+        "webp": "/work/creatives/morholidays-bresil-carnaval-11-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-bresil-carnaval-11-jours-800.avif",
+        "webp": "/work/creatives/morholidays-bresil-carnaval-11-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-bresil-carnaval-11-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-bresil-carnaval-11-jours-1080.webp"
+      }
+    ]
+  },
+  "morholidays-bresil-carnaval-nuit-11-jours": {
+    "slug": "morholidays-bresil-carnaval-nuit-11-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAABwBgCdASoYABgAPu1mqk8ppaOiKA1RMB2JbACdMoR8/fqjekcDBu9pi3S/ycgjPF+/JykOM1d4kYNMjqgAyXf93dFbrfHvxys3LeWwSqxGKhs3nWJI+ytb0efpR2iMQV/quuCx8IyUbzuK+utmKkfhLuIYiQGRak6D/wmH0N8h+EUHeRcfPjD2+gW/6cGpUSD3ybOpnijahEeVATi4zL01OToJRQuyDf48T08bWnsILQQupFyXnKHf971wO/KdBOzRkObz1+vnNKhuGaOh7d9PZX9H9qTgimcKKB2C6W4LXzr9qfawW0EB5BunOLJl1wT+rGeQdMlwwqp+0aT3Mp3UAAA=",
+    "blurFile": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-480.avif",
+        "webp": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-800.avif",
+        "webp": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-bresil-carnaval-nuit-11-jours-1080.webp"
+      }
+    ]
+  },
+  "morholidays-bresil-rio-sao-paulo-12-jours": {
+    "slug": "morholidays-bresil-rio-sao-paulo-12-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAAAQBgCdASoYABgAPu1orVCppaQiqAqpMB2JbACdMoMpDrAcsMg3L5CeudlStxb5ZZh/vCpTg1bfCsAA/pRM7Vh61qVzpdm3dJJaMsWoSeh6EIF4acVsNpwAtJVT4TUZrz0PphmNdSWWXmxZFzp9+R1X/IWBXgdRgbQp8Wlv01m935i9FeZYrTdGKHjEhyYFmLwxG5yNYW/IjujxTwBxbg8nmags4HcF7Lgdt9Mvag1aV3rEUYUzVwwfIbQXAfJvOdd27qvFssHAbJlGcaHYkA+PIxupt7m6p8fiRlFi5PvPnBy081TpCJ7i6SE+5FFjuzmAo/MrT1wp8gMf663PfvUnsknAPF3jXQKdg8hxUQ2TUrXoGDqyFGIw3VGdYAAA",
+    "blurFile": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-480.avif",
+        "webp": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-800.avif",
+        "webp": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-bresil-rio-sao-paulo-12-jours-1080.webp"
+      }
+    ]
+  },
+  "morholidays-bresil-sao-paulo-11-jours": {
+    "slug": "morholidays-bresil-sao-paulo-11-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAAAwBgCdASoYABgAPu1krE4ppaSiKA1RMB2JZgCdMoM+SNRLAVzkc3gHkP57r6F4iULCSe1gC4qtlbUAAP7EajsAu482b12cP6wJpsoMPUU5R9Cts2IW9KX8icRMJarNx7lKjIV3intaWE/dMBsf4zkI8gUX6z2P4IzvKJyy3MZEoGNR7zO9a8NS8U801KlLfG5d0XAyvA8yHClsfG6D9KsQMGvqzWFf8QfgYKXbA5TwqgUzOC4qKN5xHRDAKbjDvfVHJqYCODnNJlY/SzKmEzf/OB7XoUIwrboTlYYKeRYg4sT/RAcWrbswcMx1fAAA",
+    "blurFile": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-480.avif",
+        "webp": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-800.avif",
+        "webp": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-bresil-sao-paulo-11-jours-1080.webp"
+      }
+    ]
+  },
+  "morholidays-dubai-8-jours": {
+    "slug": "morholidays-dubai-8-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAAAQBgCdASoYABgAPu1mqk8ppaOiKA1RMB2JYgC7M2cul0f83eSLsTz8N0AXNw1aeKz6AHXElkMmowAA8Uf8GyO6mB4ZNj5sVN3XhfeP2R3Ikh4ZzyTtrVGMoljXQqNYzVXRqbNmpraJpXz+Iv9MBJQ2jDuFfoF3B+xBa2XFynYaFrNL8iw2aN9e1MzDYEH78HhRcGEn+dM/qI7rEYkybvGg52GfbvftiDEVgJpkpigPFpNmuuvqpttrXzqzQJ7LropCWDvGvXrGj4B/fJItWlipeHqFavbMUjn+EqoqP1M45+kV/HIsIXdl2DZQLxc0CCDNaBXLF/xhuQ04ktUOZ6xoAAA=",
+    "blurFile": "/work/creatives/morholidays-dubai-8-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-dubai-8-jours-480.avif",
+        "webp": "/work/creatives/morholidays-dubai-8-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-dubai-8-jours-800.avif",
+        "webp": "/work/creatives/morholidays-dubai-8-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-dubai-8-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-dubai-8-jours-1080.webp"
+      }
+    ]
+  },
+  "morholidays-espagne-barcelone-4-jours": {
+    "slug": "morholidays-espagne-barcelone-4-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADwBQCdASoYABgAPu1qrVCppaQiqAqpMB2JbACdMoSCv4+qNz44B35NE42fgCaLllP7mdSfIWvZEAD+ji+3+ukGVRH8aB8fYnfjH/12SDxk+XArLI30Urc07HPdDTCzZBhNzyj9gPAKjapPtBsz9t7kEsSOyH3PPgwOXO3x5K79y4QfZLGN6uUdZyuCtSxpjXfmb60W1omgredLrrsHKHOXe7hAfdENWZotcYUZjzFrg559cZYLnlA6nD1AmyeeB8e5utlEtBt2bf/B6BDt4p5QlAh2OseYg1mdvVZa1cYgel763AQSWrA2IQv3dkBgAAA=",
+    "blurFile": "/work/creatives/morholidays-espagne-barcelone-4-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-espagne-barcelone-4-jours-480.avif",
+        "webp": "/work/creatives/morholidays-espagne-barcelone-4-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-espagne-barcelone-4-jours-800.avif",
+        "webp": "/work/creatives/morholidays-espagne-barcelone-4-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-espagne-barcelone-4-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-espagne-barcelone-4-jours-1080.webp"
+      }
+    ]
+  },
+  "morholidays-espagne-malaga-4-jours": {
+    "slug": "morholidays-espagne-malaga-4-jours",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBQCdASoYABgAPu1sq1EppaOiqAqpMB2JagCdMyHOMrWchjDfSNy1Er+mNEixTdplTMZ8hnwAAP6RP2dln4Av+75uSYz48oJLKp/ItqJ3hhefB8ntkINNCOh3ouDw6Z+pK9jOSkq4lmQg2WRaaiWRN4KAGFr8jcvs/yvedvu3drC4X/b2gKcAV15NymhNrThvgJdoxiL0Pu5hv6WwrexflD+dBPMGkBpGsR36OjiKYUF4aPcyAn4Ky7xJ2nnfXbU0L92VpuCcHNLQdw4mBC/65sOFj80NUWSqdIhtcuFObY+g6eyyH1gx3Qn7Qd3AAAA=",
+    "blurFile": "/work/creatives/morholidays-espagne-malaga-4-jours-blur.webp",
+    "renditions": [
+      {
+        "width": 480,
+        "avif": "/work/creatives/morholidays-espagne-malaga-4-jours-480.avif",
+        "webp": "/work/creatives/morholidays-espagne-malaga-4-jours-480.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/creatives/morholidays-espagne-malaga-4-jours-800.avif",
+        "webp": "/work/creatives/morholidays-espagne-malaga-4-jours-800.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "/work/creatives/morholidays-espagne-malaga-4-jours-1080.avif",
+        "webp": "/work/creatives/morholidays-espagne-malaga-4-jours-1080.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - "@hookform/resolvers@7.0.13"
+  - "@lhci/cli@0.17.0"
+  - "@lhci/utils@0.17.0"
+  - "@paulirish/trace_engine@0.0.71"
+  - "@react-router/dev@8.5.4"
+  - "@react-router/express@8.5.4"
+  - "@react-router/node@8.5.4"
+  - "@react-router/serve@8.5.4"
+  - "@testing-library/user-event@14.6.15"
+  - "@types/node@26.6.12"
+  - jsdom@31.1.0
+  - lighthouse@13.8.0
+  - lru-cache@11.6.0
+  - react-router@8.5.4
+  - resend@6.43.1
