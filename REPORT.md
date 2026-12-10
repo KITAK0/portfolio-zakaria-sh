@@ -120,21 +120,22 @@ No other creative in the set shows a watermark.
 
 ## 6. Deployment status and the failed check
 
-- Branch `redesign/pro-portfolio` is pushed to `origin`; GitHub Actions CI passes.
+- Branch `redesign/pro-portfolio` is pushed to `origin`; GitHub Actions CI passes on the latest commit, including Chromium, Firefox, WebKit and mobile Chromium.
 - Create the PR here: <https://github.com/KITAK0/portfolio-zakaria-sh/pull/new/redesign/pro-portfolio>.
-- The production Vercel project is **`portfolio-zakaria-sh-3z1z`**. It has built this branch successfully more than once, e.g.:
+- The production Vercel project is **`portfolio-zakaria-sh-3z1z`**. It has built this branch successfully several times, e.g.:
   <https://portfolio-zakaria-sh-3z1z-h3ifainhz-kitak0s-projects.vercel.app>
   Previews are protected by Vercel SSO.
-- The red failed check is caused by a **second, stale Vercel project** named `portfolio-zakaria-sh`. Its own alias returns 404. Both projects are connected to this repository, so every push starts two builds. On a Hobby account only one build runs at a time, so one project regularly loses the build slot and reports failure. When the production project wins the slot, it succeeds.
-- **Fix:** in the Vercel dashboard for team `kitak0s-projects`, open the stale `portfolio-zakaria-sh` project → Settings → Git → Disconnect (or delete the project). Do **not** touch `portfolio-zakaria-sh-3z1z`. Then redeploy the latest commit on the production project, optionally with “Clear build cache”.
+- Some later builds of the same project failed. A clean local Vercel simulation passes (Node 26, `pnpm install --frozen-lockfile`, `VERCEL=1 pnpm build`), and CI passes, so the source is deployable. The exact Vercel build error is not accessible without dashboard authentication.
+- A second, stale Vercel project named `portfolio-zakaria-sh` is also connected to this repository. Its alias returns 404 and it fails every build. Disconnect or delete it in Vercel so it stops adding a failed check and consuming a build slot.
+- **Fix steps:** open the production project’s failed deployment in the Vercel dashboard, read the build log, then disconnect the stale project and redeploy. If the log shows a build error, patch it from there.
 - Production is still serving the previous build: <https://portfolio-zakaria-sh-3z1z.vercel.app/>. It updates when the branch is merged into `main`.
-- A clean local reproduction with Node 26, `pnpm install --frozen-lockfile` and `VERCEL=1 pnpm build` passes.
 
 ## 7. Blockers
 
-- **Stale duplicate Vercel project:** source of the failing check and the intermittent production-project build failures. Disconnect it as described above.
+- **Vercel build error not visible locally:** dashboard authentication is required to read the log. Provide the log excerpt or authorize the Vercel CLI.
+- **Stale duplicate Vercel project:** source of an extra failing check. Disconnect it.
 - **PR not opened:** `gh` CLI is not installed and no GitHub token is available locally. The branch is pushed and the pull-request URL above is ready.
-- **Preview not visually verified:** the successful Vercel preview requires SSO login. Verify it in the Vercel dashboard, then merge to deploy the same production project.
+- **Preview not visually verified:** the successful Vercel preview requires SSO login.
 - **Contact mail inactive:** requires `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL`.
 
 ## 8. Production URL guarantee
