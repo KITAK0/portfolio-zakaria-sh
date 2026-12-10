@@ -121,22 +121,24 @@ No other creative in the set shows a watermark.
 
 ## 6. Deployment status
 
-- Branch `redesign/pro-portfolio` is pushed to `origin` (commits `2eaf6b0`, `e5cdb05`, `cd9b673`).
+- Branch `redesign/pro-portfolio` is pushed to `origin`.
 - Create the PR here: <https://github.com/KITAK0/portfolio-zakaria-sh/pull/new/redesign/pro-portfolio>.
-- Vercel preview for the production project **built successfully**:
+- Vercel preview for the production project **built successfully at code commit `cd9b673`**:
   <https://portfolio-zakaria-sh-3z1z-hkpeqfrva-kitak0s-projects.vercel.app>
   It is protected by Vercel SSO, so the rendered pages could not be inspected without an account.
+- Later docs-only and empty commits (`3d1234a`, `fe9d8d6`) failed to build on Vercel with no accessible logs. They do not change the application, so the successful `cd9b673` preview is the meaningful build; retry from the Vercel dashboard before merging.
 - Production is still serving the previous build: <https://portfolio-zakaria-sh-3z1z.vercel.app/>.
-- A second, stale Vercel project (`portfolio-zakaria-sh`) is also connected to this repository and failed its preview build. Its own alias returns 404 and it is not the production URL; disconnect it in Vercel to avoid duplicate failing checks.
+- A second, stale Vercel project (`portfolio-zakaria-sh`) is also connected to this repository and fails every preview build. Its own alias returns 404 and it is not the production URL; disconnect it in Vercel to avoid duplicate failing checks.
 
 ## 7. Blockers
 
 - **PR not opened:** `gh` CLI is not installed and no GitHub token is available locally. The branch is pushed and the pull-request URL above is ready.
 - **Preview not visually verified:** the successful Vercel preview requires SSO login. Verify it in the Vercel dashboard, then merge to deploy the same production project.
+- **Latest Vercel builds fail:** docs-only/empty commits fail on both connected projects while the code commit succeeded. No build logs are accessible without Vercel authentication; retry from the dashboard.
 - **Stale duplicate Vercel project:** see above. Not the production project, but it produces a failing check on the branch.
 - **Contact mail inactive:** requires `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL`.
 - **Local browser coverage:** Firefox/WebKit are not installed locally; CI installs and runs them.
 
 ## 8. Production URL guarantee
 
-The existing Vercel project and URL <https://portfolio-zakaria-sh-3z1z.vercel.app/> are preserved. No project was renamed or recreated. The production project's preview build for this branch succeeded; merging `redesign/pro-portfolio` into `main` should redeploy the same project and URL.
+The existing Vercel project and URL <https://portfolio-zakaria-sh-3z1z.vercel.app/> are preserved. No project was renamed or recreated. The production project built this branch successfully at `cd9b673`; merging `redesign/pro-portfolio` into `main` should redeploy the same project and URL once the dashboard build issue is resolved.
