@@ -1,6 +1,6 @@
 # Redesign plan — Zakaria Souhar portfolio
 
-Status: **audit complete; implementation not started.** This plan is the approval checkpoint requested before the build.
+Status: **implementation complete on `redesign/pro-portfolio`; final deployment and owner confirmations pending.** Validation, Playwright, axe and Lighthouse gates pass locally.
 
 Production target: <https://portfolio-zakaria-sh-3z1z.vercel.app/> (existing URL, existing Vercel project)
 Repo: <https://github.com/KITAK0/portfolio-zakaria-sh> — app in `/portfolio`

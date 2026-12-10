@@ -23,6 +23,12 @@ A running log. New decisions are appended with a date and a one-line reason.
 | 15 | Use Resend with an environment key rather than a public form endpoint. | Secrets stay server-side and the API can validate the payload independently of the browser. |
 | 16 | Preserve the existing real content and archive the old campaign work. | The brief requires reuse, not replacement, and the old work is real evidence. |
 | 17 | Do not loosen Lighthouse or test thresholds to make a phase pass. | The requested budgets are acceptance criteria, not suggestions. |
+| 18 | Show creative categories in card metadata instead of an overlay badge. | The badge covered campaign artwork, including real text and the documented Canva watermark, and duplicated the accessible name. |
+| 19 | Hide lightbox arrow buttons on small screens while keeping swipe, keyboard and counter controls. | The arrows crowded the mobile image; swipe and keyboard remain fully functional and tested. |
+| 20 | Gate Vercel Analytics and Speed Insights behind a build-time `__VERCEL__` flag. | They are only meaningful on Vercel; locally they produced console 404s and hurt Best Practices. |
+| 21 | Preload the two self-hosted Latin font subsets. | Removes the last render-blocking font chain while keeping text stable during load. |
+| 22 | Provide `llms.txt` and `Person` JSON-LD. | Lighthouse's newer agentic checks and richer search results both benefit from explicit, machine-readable identity data. |
+| 23 | Keep the real 404 status via a loader-thrown response plus `ErrorBoundary`. | A rendered "not found" page must not return HTTP 200 for crawlers or users. |
 
 ## Pending decisions requiring owner input
 
