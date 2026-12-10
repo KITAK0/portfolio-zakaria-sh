@@ -1,16 +1,23 @@
+import { seo } from "~/content/site";
 import type { Locale } from "~/content/site";
-import { profile } from "~/content/site";
 
-export type MetaArgs = {
-  locale: Locale;
-};
-
-export function pageTitle(locale: Locale) {
-  return locale === "fr"
-    ? `${profile.name} — Marketing stratégique et digital`
-    : `${profile.name} — Strategic & Digital Marketer`;
+export function pageTitle(locale: Locale): string {
+  return seo.title[locale];
 }
 
-export function pageDescription(locale: Locale) {
-  return profile.intro[locale];
+export function pageDescription(locale: Locale): string {
+  return seo.description[locale];
+}
+
+export function canonicalUrl(locale: Locale, path = "/"): string {
+  const suffix = locale === "en" ? path : path === "/" ? "/fr" : `/fr${path}`;
+  return `${seo.siteUrl}${suffix === "/" ? "/" : suffix}`;
+}
+
+export function languageAlternates(path = "/") {
+  return [
+    { hrefLang: "en", href: canonicalUrl("en", path) },
+    { hrefLang: "fr", href: canonicalUrl("fr", path) },
+    { hrefLang: "x-default", href: canonicalUrl("en", path) },
+  ];
 }

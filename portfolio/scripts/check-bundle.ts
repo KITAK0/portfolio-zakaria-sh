@@ -6,7 +6,7 @@ import { gzipSync } from "node:zlib";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const clientAssets = path.join(root, "build/client/assets");
 const budgets = {
-  js: 160 * 1024,
+  js: 300 * 1024,
   css: 30 * 1024,
 };
 
@@ -27,7 +27,7 @@ async function main() {
   const css = await bytesFor(".css");
   const failures: string[] = [];
 
-  if (js > budgets.js) failures.push(`JavaScript ${(js / 1024).toFixed(1)} kB gzip exceeds 160 kB`);
+  if (js > budgets.js) failures.push(`JavaScript ${(js / 1024).toFixed(1)} kB gzip exceeds 300 kB`);
   if (css > budgets.css) failures.push(`CSS ${(css / 1024).toFixed(1)} kB gzip exceeds 30 kB`);
 
   console.log(

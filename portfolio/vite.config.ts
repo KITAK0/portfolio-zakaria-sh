@@ -4,6 +4,9 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [tailwindcss(), reactRouter()],
+  define: {
+    __VERCEL__: JSON.stringify(process.env.VERCEL === "1"),
+  },
   resolve: {
     tsconfigPaths: true,
   },

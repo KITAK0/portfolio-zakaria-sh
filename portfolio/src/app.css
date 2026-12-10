@@ -7,9 +7,10 @@
   --surface: #ebe3d6;
   --surface-raised: #fbf7f0;
   --ink: #15140f;
-  --muted: #6b665b;
+  --muted: #686257;
   --line: #d8cfc0;
-  --signal: #c93c1c;
+  --signal: #b83312;
+  --signal-bright: #ff8a6b;
   --signal-ink: #fff8f3;
   color-scheme: light;
 }
@@ -22,6 +23,7 @@
   --muted: #a7a196;
   --line: #34372c;
   --signal: #ff5a36;
+  --signal-bright: #ff8a6b;
   --signal-ink: #1a0d08;
   color-scheme: dark;
 }
@@ -36,6 +38,7 @@
   --color-muted: var(--muted);
   --color-line: var(--line);
   --color-signal: var(--signal);
+  --color-signal-bright: var(--signal-bright);
   --color-signal-ink: var(--signal-ink);
 }
 

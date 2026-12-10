@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-zakaria-sh-3z1z.vercel.app/sitemap.xml

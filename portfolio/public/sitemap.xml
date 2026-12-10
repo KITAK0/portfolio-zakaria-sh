@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/fr</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/work/morholidays</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/morholidays"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/morholidays"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/morholidays</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/morholidays"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/morholidays"/>
+  </url>
+</urlset>

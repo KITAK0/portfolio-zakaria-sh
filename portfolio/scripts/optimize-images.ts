@@ -5,12 +5,7 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const sourceDir = path.join(root, "design-sources/creatives");
-const outputDir = path.join(root, "public/work/creatives");
-const manifestDir = path.join(root, "src/content/generated");
-const manifestPath = path.join(manifestDir, "creatives.json");
 
-const widths = [480, 800, 1080] as const;
 const sourceExtensions = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
 
 type Rendition = {
@@ -19,7 +14,7 @@ type Rendition = {
   webp: string;
 };
 
-type CreativeAsset = {
+export type GeneratedAsset = {
   slug: string;
   width: number;
   height: number;
@@ -28,6 +23,34 @@ type CreativeAsset = {
   blurFile: string;
   renditions: Rendition[];
 };
+
+type ImageSet = {
+  label: string;
+  sourceDir: string;
+  outputDir: string;
+  publicPath: string;
+  manifestPath: string;
+  widths: readonly number[];
+};
+
+const imageSets: ImageSet[] = [
+  {
+    label: "creatives",
+    sourceDir: path.join(root, "design-sources/creatives"),
+    outputDir: path.join(root, "public/work/creatives"),
+    publicPath: "/work/creatives",
+    manifestPath: path.join(root, "src/content/generated/creatives.json"),
+    widths: [480, 800, 1080],
+  },
+  {
+    label: "campaigns",
+    sourceDir: path.join(root, "public/assets"),
+    outputDir: path.join(root, "public/work/campaigns"),
+    publicPath: "/work/campaigns",
+    manifestPath: path.join(root, "src/content/generated/campaigns.json"),
+    widths: [400, 800, 1200],
+  },
+];
 
 function isSourceFile(name: string) {
   return sourceExtensions.has(path.extname(name).toLowerCase());
@@ -56,27 +79,24 @@ async function isFresh(source: string, outputs: string[]) {
   return outputStats.every((output) => output && output.mtimeMs >= sourceStat.mtimeMs);
 }
 
-async function optimizeCreative(file: string): Promise<CreativeAsset> {
+async function optimizeImage(set: ImageSet, file: string): Promise<GeneratedAsset> {
   const slug = slugFromFile(file);
-  const source = path.join(sourceDir, file);
+  const source = path.join(set.sourceDir, file);
   const metadata = await sharp(source).metadata();
 
   if (!metadata.width || !metadata.height) {
     throw new Error(`Cannot read dimensions for ${file}`);
   }
 
-  const nativeWidth = Math.min(metadata.width, widths[widths.length - 1] ?? metadata.width);
-  const activeWidths = widths.filter((width) => width <= nativeWidth);
+  const nativeWidth = Math.min(metadata.width, set.widths[set.widths.length - 1] ?? metadata.width);
+  const activeWidths = set.widths.filter((width) => width <= nativeWidth);
   const renditions: Rendition[] = [];
-  const expectedOutputs: string[] = [];
 
   for (const width of activeWidths) {
     const avifName = `${slug}-${width}.avif`;
     const webpName = `${slug}-${width}.webp`;
-    const avifPath = path.join(outputDir, avifName);
-    const webpPath = path.join(outputDir, webpName);
-
-    expectedOutputs.push(avifPath, webpPath);
+    const avifPath = path.join(set.outputDir, avifName);
+    const webpPath = path.join(set.outputDir, webpName);
 
     if (!(await isFresh(source, [avifPath]))) {
       await sharp(source)
@@ -94,13 +114,13 @@ async function optimizeCreative(file: string): Promise<CreativeAsset> {
 
     renditions.push({
       width,
-      avif: `/work/creatives/${avifName}`,
-      webp: `/work/creatives/${webpName}`,
+      avif: `${set.publicPath}/${avifName}`,
+      webp: `${set.publicPath}/${webpName}`,
     });
   }
 
   const blurName = `${slug}-blur.webp`;
-  const blurPath = path.join(outputDir, blurName);
+  const blurPath = path.join(set.outputDir, blurName);
 
   if (!(await isFresh(source, [blurPath]))) {
     await sharp(source).resize({ width: 24 }).webp({ quality: 40 }).toFile(blurPath);
@@ -114,25 +134,29 @@ async function optimizeCreative(file: string): Promise<CreativeAsset> {
     height: metadata.height,
     aspectRatio: Number((metadata.width / metadata.height).toFixed(4)),
     blurDataURL: `data:image/webp;base64,${blurBuffer.toString("base64")}`,
-    blurFile: `/work/creatives/${blurName}`,
+    blurFile: `${set.publicPath}/${blurName}`,
     renditions,
   };
 }
 
-async function main() {
-  await mkdir(outputDir, { recursive: true });
-  await mkdir(manifestDir, { recursive: true });
+async function optimizeSet(set: ImageSet) {
+  await mkdir(set.outputDir, { recursive: true });
 
-  const files = (await readdir(sourceDir)).filter(isSourceFile).sort();
-  const assets = await Promise.all(files.map(optimizeCreative));
+  const files = (await readdir(set.sourceDir)).filter(isSourceFile).sort();
+  const assets = await Promise.all(files.map((file) => optimizeImage(set, file)));
   const manifest = Object.fromEntries(assets.map((asset) => [asset.slug, asset]));
 
-  await writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  await writeFile(set.manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
 
   const totalWidths = assets.reduce((sum, asset) => sum + asset.renditions.length, 0);
   console.log(
-    `Optimized ${assets.length} creatives (${totalWidths} widths, AVIF + WebP + blur) into public/work/creatives.`,
+    `[${set.label}] ${assets.length} images, ${totalWidths} widths, AVIF + WebP + blur → ${set.publicPath}`,
   );
+}
+
+async function main() {
+  await mkdir(path.join(root, "src/content/generated"), { recursive: true });
+  await Promise.all(imageSets.map(optimizeSet));
 }
 
 main().catch((error: unknown) => {

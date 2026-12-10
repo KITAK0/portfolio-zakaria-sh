@@ -1,0 +1,16 @@
+# Zakaria Souhar — Strategic & Digital Marketer
+
+> Portfolio of Zakaria Souhar, a strategic and digital marketer based in El Jadida, Morocco. Strategy, content and campaign execution for Moroccan and international brands.
+
+## Pages
+
+- [Home (English)](https://portfolio-zakaria-sh-3z1z.vercel.app/): profile, selected work, creative gallery, services, process and contact.
+- [Accueil (Français)](https://portfolio-zakaria-sh-3z1z.vercel.app/fr): version française du portfolio.
+- [MorHolidays case study](https://portfolio-zakaria-sh-3z1z.vercel.app/work/morholidays): travel and tourism campaign work.
+- [Étude de cas MorHolidays](https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/morholidays): version française de l'étude de cas.
+
+## Notes
+
+- Creative work shown: seven MorHolidays destination campaign creatives for Spain, Brazil and Dubai.
+- Results, testimonials and additional client roles are published only after verification.
+- Contact: sh.kzakaria98@gmail.com

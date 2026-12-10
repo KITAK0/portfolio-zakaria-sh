@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+
+import {
+  caseStudies,
+  creatives,
+  localePath,
+  localized,
+  publishedCaseStudies,
+  type Localized,
+} from "./site";
+
+function expectLocalized(value: Localized) {
+  expect(value.en.trim().length).toBeGreaterThan(0);
+  expect(value.fr.trim().length).toBeGreaterThan(0);
+}
+
+describe("content model", () => {
+  it("contains all seven MorHolidays creatives with unique slugs", () => {
+    expect(creatives).toHaveLength(7);
+    expect(new Set(creatives.map((creative) => creative.slug)).size).toBe(7);
+    expect(creatives.every((creative) => creative.client === "MorHolidays")).toBe(true);
+  });
+
+  it("has accurate alt text in both languages", () => {
+    for (const creative of creatives) {
+      expectLocalized(creative.alt);
+      expect(creative.alt.en).not.toMatch(/TODO/i);
+      expect(creative.alt.fr).not.toMatch(/TODO/i);
+    }
+  });
+
+  it("keeps unverified claims out of public values", () => {
+    for (const creative of creatives) {
+      expect(creative.role.status).toBe("pending");
+      expect(creative.role.value).toBeNull();
+      expect(creative.platform.value).toBeNull();
+      expect(creative.year.value).toBeNull();
+    }
+  });
+
+  it("publishes only the confirmed MorHolidays case study", () => {
+    expect(publishedCaseStudies().map((study) => study.slug)).toEqual(["morholidays"]);
+    expect(caseStudies).toHaveLength(4);
+  });
+
+  it("builds locale paths without duplicating the French prefix", () => {
+    expect(localePath("en")).toBe("/");
+    expect(localePath("fr")).toBe("/fr");
+    expect(localePath("fr", "/work/italset")).toBe("/fr/work/italset");
+    expect(localized({ en: "Work", fr: "Projets" }, "fr")).toBe("Projets");
+  });
+});

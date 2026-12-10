@@ -1,0 +1,17 @@
+{
+  "name": "Zakaria Souhar — Strategic & Digital Marketer",
+  "short_name": "Zakaria Souhar",
+  "description": "Strategic and digital marketer working across strategy, content and campaigns.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#11120e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

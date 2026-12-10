@@ -1,0 +1,122 @@
+{
+  "modern-furniture": {
+    "slug": "modern-furniture",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBQCdASoYABgAPu1qqVAppiOiqA1RMB2JYgCxHoABW7SThQ2tWkezEzKH2UF6Sq8IAAD+jR59cMg76BTAaxlk8Q5jNpCSLgLfxn4JOKQlhvu6FmMtR7bkhX+LfFRMe8EUXxCZ+Aeb5ujJbLG9RTata9g0HOoZUyAPppvmRQRtEegBr6V1ldXB8DVo9fSFZXxyYsPNr/iJpJJtRkAAAA==",
+    "blurFile": "/work/campaigns/modern-furniture-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/modern-furniture-400.avif",
+        "webp": "/work/campaigns/modern-furniture-400.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/campaigns/modern-furniture-800.avif",
+        "webp": "/work/campaigns/modern-furniture-800.webp"
+      }
+    ]
+  },
+  "noody-flavors": {
+    "slug": "noody-flavors",
+    "width": 583,
+    "height": 823,
+    "aspectRatio": 0.7084,
+    "blurDataURL": "data:image/webp;base64,UklGRloBAABXRUJQVlA4IE4BAABwBwCdASoYACIAPu1qrk+ppiSiKqoBMB2JbACxHyq+9fongDLABvCRkqwjHVzJRsfNrXfe6B3VE91EdvzcW99vRCRmaAD+7FDsZgkJwSJQ4sFtFjMz4blox0FHzqh4bsDZOLuIhzGzWPeZY++fj5MF35PVeDg5oFI9LNg+2e3q72a8wgP3NdzyhNP2AF0dieyrXJdBFjv4bUEmipJHbFUlfZ7J6Bke1UQfxxpn21XUf9/4IGZtwmr/8X5XUVaY+6efd1GO+1dyI9WjyFYfaH85P2dHWVOQB/HXcNROkJHnGcxKDe5mONEYv3J2tmbIMOR0y3V7lwtXV+KsDEaMIgTAUnO4Y9GVTrPH2xByJh1TeMoR2TEpCeEJNoSBZ+JU93CDQMzcI9/X7C7+T7oTaonobxbaf1zXtvmSMC1T1S1Jz4WxyscF1ZVfmuaC8UAA",
+    "blurFile": "/work/campaigns/noody-flavors-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/noody-flavors-400.avif",
+        "webp": "/work/campaigns/noody-flavors-400.webp"
+      }
+    ]
+  },
+  "noody-spicy": {
+    "slug": "noody-spicy",
+    "width": 727,
+    "height": 823,
+    "aspectRatio": 0.8834,
+    "blurDataURL": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAADQBgCdASoYABsAPu1krE+ppSQiMBgIATAdiWwAnTKEdUbcNwBVNpvYZA2onEtH9YfWNw4C9kisPYyySmugcsAA/tqci2/Djfb06sdySi5TQoz84meNoAy37bv+mnZLH1oOAyu4kj5tDzAwAtwOmjecKqy0976yBApph3hB4I0U3RIaL6lBHRwa1cF7WhaPIGhwZljuz/j4cY4MTxAt/7uqsNhr+/433867Sq8hZX5wo3znMYgRknM1P1p0tWXUFfvd6zZRYYME4jMCcudg/uJ1KxM0+5f64PIjCrRQdlrdh1pJ1bm54SI9jM3SDFuTyJ7HQ6dAfuxE3fSeNSg3qxnXpda6KgA38f0DWDET+pB/VU+t6Z/gonTOYjSuwgKYAAA=",
+    "blurFile": "/work/campaigns/noody-spicy-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/noody-spicy-400.avif",
+        "webp": "/work/campaigns/noody-spicy-400.webp"
+      }
+    ]
+  },
+  "sanlam-1": {
+    "slug": "sanlam-1",
+    "width": 725,
+    "height": 823,
+    "aspectRatio": 0.8809,
+    "blurDataURL": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAACwBQCdASoYABsAPu1kqE2ppaOiMAgBMB2JbACdMoRwAdGdBlrz5xOByGf5mvOnE+hiSpiJ4OgA/s74VMUEE0IZ5Bj0DovnYriX1YSIrxChVETKbNPBK5QhVBNpR1eSjwVceoX5SpZiXdPToBWlBCtFChUS1iFu6AqxBWAbFTY/12fyzwYuL4tn30Epf49YAZEA2f2/iLRQ9SDGfA2z2YKii8Pf08HcHmxGpI1z4Ev+59yyJE6scMnRNE1Mk9OpViAOQUiLdy1gA2+RC5WL3IQVjhU2DUmYv4rxcTOhwffq/urtiN2yB8z59J+GQR/9opj1piekHMb3R4AA",
+    "blurFile": "/work/campaigns/sanlam-1-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/sanlam-1-400.avif",
+        "webp": "/work/campaigns/sanlam-1-400.webp"
+      }
+    ]
+  },
+  "sanlam-app": {
+    "slug": "sanlam-app",
+    "width": 597,
+    "height": 823,
+    "aspectRatio": 0.7254,
+    "blurDataURL": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAADwBwCdASoYACEAPu1eq02ppKQiMBqqqTAdiWwAsR7+uiyUc+zY6SPZiMBkV5hu13gsURB0MNcycn/Vyhh70Oh9jOIzVyPgTuAA/r5gt5XlGYKwxmVVTUXipPn0crKabhTP5EIbaGSgGpFyl/hfrwspss9Vd9gjuMg/eyvA5Jl24nfSUEFHC3yocC0zt+aAQTEmSCUuILOlka9uZmWhgq82CSaEObCF+Nix2LhzviD8p/SLljME6QelhafTckWKB0ULr5NDjT2tFq1A0qReRnz7n+DluKeJMcC04SpVAr5MoUoy80rI9942c2bjKQj0Z2gxKFsTul77fmavltaJV032vbBOG1IqNlDesqeipZ0k5ZU6vZ2sSbB5fp1C8pmx8ZgeyYx5j8vLDEeifNYRJYmTF9ZfiqB1MO4TTltaEVrdMfAA",
+    "blurFile": "/work/campaigns/sanlam-app-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/sanlam-app-400.avif",
+        "webp": "/work/campaigns/sanlam-app-400.webp"
+      }
+    ]
+  },
+  "sanlam-auto": {
+    "slug": "sanlam-auto",
+    "width": 729,
+    "height": 823,
+    "aspectRatio": 0.8858,
+    "blurDataURL": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAABwBgCdASoYABsAPu1mqU2ppaOiMAgBMB2JQBOmUFp+lQWL/aWOl6Uh5ilGavMqn4+PGLJ+fGFgU4psOQAA/s74VMT7EuIZ44fp2NCb2DyZthgGMq7uh5o2W4S6ZREdAKbVCRO4dWKh8AxR6AWi/VhxFFu+ITNOERqs0xZdu8glPGsVpakOBKQbOKAk0IKyX8BWjh1Yf89LWwqiav3sWc4ge9jqq0PFF/T7Q2np9kaKSTUnLiw644XyUC93Y+cLdnrMpG+5pfA8RHKSQiifE53PYfJqtpjX8W/U8XWlybNeWEyks+hqucmjWDOr125IlEc6vxt1a2GpPquuUhpMeAAA",
+    "blurFile": "/work/campaigns/sanlam-auto-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/sanlam-auto-400.avif",
+        "webp": "/work/campaigns/sanlam-auto-400.webp"
+      }
+    ]
+  },
+  "travel-promo": {
+    "slug": "travel-promo",
+    "width": 2160,
+    "height": 2160,
+    "aspectRatio": 1,
+    "blurDataURL": "data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAADQBQCdASoYABgAPu1srFEppaQiqAqpMB2JbACdMt9OAA4xTI60J0hxleCP/rr0V0jQWCH8cdYAAP5b2gklq99Ak5GTJ6oJYfos27z5/aZPMUBCsD+styeUrglDRmrpQT1gMay5cAtBKsh1i+2B+KQVnDerjrFHJ1aCfOrnf1CY5z4ZGCj+sJLg54PZXMut9f+qSPF161LBqriwVfKkWv+Nuw5Y7ATPFi8Mb56+ToclAWn/9aREVU6BAbRF4rx0mKwWqQSooh3C+w+vHzX2gCEJFvTJgNTa0Fhr2RS9GqXAnJHHZ/5/+7P8WrVna7RlOHFY39g9mMFpmJ5PDU5/I8AhBgxdmKRUiTkIbd4vq3d8sFUiIqfJuCAA",
+    "blurFile": "/work/campaigns/travel-promo-blur.webp",
+    "renditions": [
+      {
+        "width": 400,
+        "avif": "/work/campaigns/travel-promo-400.avif",
+        "webp": "/work/campaigns/travel-promo-400.webp"
+      },
+      {
+        "width": 800,
+        "avif": "/work/campaigns/travel-promo-800.avif",
+        "webp": "/work/campaigns/travel-promo-800.webp"
+      },
+      {
+        "width": 1200,
+        "avif": "/work/campaigns/travel-promo-1200.avif",
+        "webp": "/work/campaigns/travel-promo-1200.webp"
+      }
+    ]
+  }
+}
