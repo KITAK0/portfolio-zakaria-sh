@@ -37,3 +37,4 @@ A running log. New decisions are appended with a date and a one-line reason.
 - WhatsApp and LinkedIn destinations.
 - Permission to publish any additional website-list projects.
 - Privacy/legal copy and business details.
+- Disconnect the stale `portfolio-zakaria-sh` Vercel project from this repository; the production project is `portfolio-zakaria-sh-3z1z`.

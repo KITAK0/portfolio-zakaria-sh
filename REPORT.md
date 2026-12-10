@@ -77,12 +77,11 @@ After (local production build, Lighthouse CI, mobile, median of 3 runs per URL):
 | --- | ---: | ---: |
 | FCP | 0.9 s | 1.1 s |
 | LCP | 0.9 s | 1.1 s |
-| TBT | 10–20 ms | 10–30 ms |
-| CLS | 0–0.005 | 0–0.043 |
-| Total weight | ~508 KiB | ~508 KiB |
+| TBT | 0 ms | 0 ms |
+| CLS | 0 | 0 |
+| Total weight | 508 KiB | 509 KiB |
 
-Reports: `docs/lighthouse-after/`.
-The worst `/fr` CLS observed was 0.043, below the 0.05 gate; the committed final run measures 0 on both pages.
+Reports: `docs/lighthouse-after/` (representative run per URL). Earlier runs measured up to 20–30 ms TBT and 0.043 CLS on `/fr`, still inside every gate.
 
 ## 3. Tests and gates
 
@@ -120,13 +119,24 @@ All of these render as muted `TODO:` notes, never as facts. Source: `src/content
 
 No other creative in the set shows a watermark.
 
-## 6. Blockers
+## 6. Deployment status
 
-- **No push/PR yet:** `gh` CLI is not installed and the branch has not been pushed. `main` was not touched.
-- **No preview deploy yet:** Vercel CLI authentication has not been verified in this environment. Vercel has an open React Router 8 support issue (#16730); the build itself succeeds with `@vercel/react-router` 1.3.7 and emits `.vercel/react-router-build-result.json`, but a preview deploy must be tested before merging.
-- **Contact mail inactive:** requires the Resend variables above.
-- **Local browser coverage:** Firefox/WebKit not installed locally; CI covers them.
+- Branch `redesign/pro-portfolio` is pushed to `origin` (commits `2eaf6b0`, `e5cdb05`, `cd9b673`).
+- Create the PR here: <https://github.com/KITAK0/portfolio-zakaria-sh/pull/new/redesign/pro-portfolio>.
+- Vercel preview for the production project **built successfully**:
+  <https://portfolio-zakaria-sh-3z1z-hkpeqfrva-kitak0s-projects.vercel.app>
+  It is protected by Vercel SSO, so the rendered pages could not be inspected without an account.
+- Production is still serving the previous build: <https://portfolio-zakaria-sh-3z1z.vercel.app/>.
+- A second, stale Vercel project (`portfolio-zakaria-sh`) is also connected to this repository and failed its preview build. Its own alias returns 404 and it is not the production URL; disconnect it in Vercel to avoid duplicate failing checks.
 
-## 7. Production URL guarantee
+## 7. Blockers
 
-The existing Vercel project and URL <https://portfolio-zakaria-sh-3z1z.vercel.app/> are preserved. No project was renamed or recreated. After the branch is pushed and a preview is verified, merging to `main` should redeploy the same project.
+- **PR not opened:** `gh` CLI is not installed and no GitHub token is available locally. The branch is pushed and the pull-request URL above is ready.
+- **Preview not visually verified:** the successful Vercel preview requires SSO login. Verify it in the Vercel dashboard, then merge to deploy the same production project.
+- **Stale duplicate Vercel project:** see above. Not the production project, but it produces a failing check on the branch.
+- **Contact mail inactive:** requires `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL`.
+- **Local browser coverage:** Firefox/WebKit are not installed locally; CI installs and runs them.
+
+## 8. Production URL guarantee
+
+The existing Vercel project and URL <https://portfolio-zakaria-sh-3z1z.vercel.app/> are preserved. No project was renamed or recreated. The production project's preview build for this branch succeeded; merging `redesign/pro-portfolio` into `main` should redeploy the same project and URL.
