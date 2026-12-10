@@ -1,61 +1,9 @@
 [
   {
     "url": "http://127.0.0.1:4173/",
-    "isRepresentativeRun": false,
-    "htmlPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1--2026_12_10_19_37_14.report.html",
-    "jsonPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1--2026_12_10_19_37_14.report.json",
-    "summary": {
-      "performance": 1,
-      "accessibility": 1,
-      "best-practices": 1,
-      "seo": 1,
-      "agentic-browsing": 1
-    }
-  },
-  {
-    "url": "http://127.0.0.1:4173/",
-    "isRepresentativeRun": false,
-    "htmlPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1--2026_12_10_19_37_32.report.html",
-    "jsonPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1--2026_12_10_19_37_32.report.json",
-    "summary": {
-      "performance": 1,
-      "accessibility": 1,
-      "best-practices": 1,
-      "seo": 1,
-      "agentic-browsing": 1
-    }
-  },
-  {
-    "url": "http://127.0.0.1:4173/fr",
-    "isRepresentativeRun": false,
-    "htmlPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1-fr-2026_12_10_19_37_48.report.html",
-    "jsonPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1-fr-2026_12_10_19_37_48.report.json",
-    "summary": {
-      "performance": 1,
-      "accessibility": 1,
-      "best-practices": 1,
-      "seo": 1,
-      "agentic-browsing": 1
-    }
-  },
-  {
-    "url": "http://127.0.0.1:4173/fr",
-    "isRepresentativeRun": false,
-    "htmlPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1-fr-2026_12_10_19_37_56.report.html",
-    "jsonPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1-fr-2026_12_10_19_37_56.report.json",
-    "summary": {
-      "performance": 1,
-      "accessibility": 1,
-      "best-practices": 1,
-      "seo": 1,
-      "agentic-browsing": 1
-    }
-  },
-  {
-    "url": "http://127.0.0.1:4173/",
     "isRepresentativeRun": true,
-    "htmlPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1--2026_12_10_19_37_23.report.html",
-    "jsonPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1--2026_12_10_19_37_23.report.json",
+    "htmlPath": "127_0_0_1--2026_12_10_19_37_23.report.html",
+    "jsonPath": "127_0_0_1--2026_12_10_19_37_23.report.json",
     "summary": {
       "performance": 1,
       "accessibility": 1,
@@ -67,8 +15,8 @@
   {
     "url": "http://127.0.0.1:4173/fr",
     "isRepresentativeRun": true,
-    "htmlPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1-fr-2026_12_10_19_37_40.report.html",
-    "jsonPath": "/home/kitako/Desktop/projects/portfolio/docs/lighthouse-after/127_0_0_1-fr-2026_12_10_19_37_40.report.json",
+    "htmlPath": "127_0_0_1-fr-2026_12_10_19_37_40.report.html",
+    "jsonPath": "127_0_0_1-fr-2026_12_10_19_37_40.report.json",
     "summary": {
       "performance": 1,
       "accessibility": 1,
