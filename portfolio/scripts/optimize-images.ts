@@ -6,6 +6,11 @@ import sharp from "sharp";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
+// Vercel build machines are memory-constrained. Encoding several large images at
+// once can spike libvips memory and fail the deployment, so default to one image
+// at a time and allow an override for fast local runs.
+sharp.concurrency(Number(process.env.SHARP_CONCURRENCY ?? 1));
+
 const sourceExtensions = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
 
 type Rendition = {
@@ -143,7 +148,10 @@ async function optimizeSet(set: ImageSet) {
   await mkdir(set.outputDir, { recursive: true });
 
   const files = (await readdir(set.sourceDir)).filter(isSourceFile).sort();
-  const assets = await Promise.all(files.map((file) => optimizeImage(set, file)));
+  const assets: GeneratedAsset[] = [];
+  for (const file of files) {
+    assets.push(await optimizeImage(set, file));
+  }
   const manifest = Object.fromEntries(assets.map((asset) => [asset.slug, asset]));
 
   await writeFile(set.manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
@@ -156,7 +164,9 @@ async function optimizeSet(set: ImageSet) {
 
 async function main() {
   await mkdir(path.join(root, "src/content/generated"), { recursive: true });
-  await Promise.all(imageSets.map(optimizeSet));
+  for (const set of imageSets) {
+    await optimizeSet(set);
+  }
 }
 
 main().catch((error: unknown) => {
