@@ -1,0 +1,212 @@
+{
+  "live": {
+    "url": "https://portfolio-zakaria-sh-3z1z.vercel.app/",
+    "viewports": {
+      "375": {
+        "status": 200,
+        "documentHeight": 6046,
+        "consoleErrors": [],
+        "failedRequests": [],
+        "title": "Zakaria Souhar | Strategic & Digital Marketer",
+        "description": "Zakaria Souhar — Strategic & Digital Marketer. Expert in content strategy, brand development, and digital advertising.",
+        "bodyTextLength": 2134,
+        "visibleLinks": 5,
+        "headings": [
+          "H1: Strategic Digital Marketer & Founder.",
+          "H2: Profile",
+          "H3: Languages",
+          "H3: Education",
+          "H3: Core strengths",
+          "H2: Professional background",
+          "H2: Featured campaigns",
+          "H3: SANLAM Maroc",
+          "H3: NOODY Maroc",
+          "H3: MorHolidays",
+          "H3: Furniture",
+          "H2: Selected websites",
+          "H2: Work together"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(11, 13, 16)",
+        "fonts": "Inter, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      },
+      "768": {
+        "status": 200,
+        "documentHeight": 4968,
+        "consoleErrors": [],
+        "failedRequests": [],
+        "title": "Zakaria Souhar | Strategic & Digital Marketer",
+        "description": "Zakaria Souhar — Strategic & Digital Marketer. Expert in content strategy, brand development, and digital advertising.",
+        "bodyTextLength": 2178,
+        "visibleLinks": 10,
+        "headings": [
+          "H1: Strategic Digital Marketer & Founder.",
+          "H2: Profile",
+          "H3: Languages",
+          "H3: Education",
+          "H3: Core strengths",
+          "H2: Professional background",
+          "H2: Featured campaigns",
+          "H3: SANLAM Maroc",
+          "H3: NOODY Maroc",
+          "H3: MorHolidays",
+          "H3: Furniture",
+          "H2: Selected websites",
+          "H2: Work together"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(11, 13, 16)",
+        "fonts": "Inter, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      },
+      "1280": {
+        "status": 200,
+        "documentHeight": 4602,
+        "consoleErrors": [],
+        "failedRequests": [],
+        "title": "Zakaria Souhar | Strategic & Digital Marketer",
+        "description": "Zakaria Souhar — Strategic & Digital Marketer. Expert in content strategy, brand development, and digital advertising.",
+        "bodyTextLength": 2178,
+        "visibleLinks": 10,
+        "headings": [
+          "H1: Strategic Digital Marketer & Founder.",
+          "H2: Profile",
+          "H3: Languages",
+          "H3: Education",
+          "H3: Core strengths",
+          "H2: Professional background",
+          "H2: Featured campaigns",
+          "H3: SANLAM Maroc",
+          "H3: NOODY Maroc",
+          "H3: MorHolidays",
+          "H3: Furniture",
+          "H2: Selected websites",
+          "H2: Work together"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(11, 13, 16)",
+        "fonts": "Inter, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      },
+      "1920": {
+        "status": 200,
+        "documentHeight": 4602,
+        "consoleErrors": [],
+        "failedRequests": [],
+        "title": "Zakaria Souhar | Strategic & Digital Marketer",
+        "description": "Zakaria Souhar — Strategic & Digital Marketer. Expert in content strategy, brand development, and digital advertising.",
+        "bodyTextLength": 2178,
+        "visibleLinks": 10,
+        "headings": [
+          "H1: Strategic Digital Marketer & Founder.",
+          "H2: Profile",
+          "H3: Languages",
+          "H3: Education",
+          "H3: Core strengths",
+          "H2: Professional background",
+          "H2: Featured campaigns",
+          "H3: SANLAM Maroc",
+          "H3: NOODY Maroc",
+          "H3: MorHolidays",
+          "H3: Furniture",
+          "H2: Selected websites",
+          "H2: Work together"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(11, 13, 16)",
+        "fonts": "Inter, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      }
+    }
+  },
+  "local": {
+    "url": "http://127.0.0.1:4173/",
+    "viewports": {
+      "375": {
+        "status": null,
+        "documentHeight": 812,
+        "consoleErrors": [
+          "navigation: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4173/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4173/\", waiting until \"networkidle\"\u001b[22m\n"
+        ],
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:4173/",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          }
+        ],
+        "title": "127.0.0.1",
+        "bodyTextLength": 162,
+        "visibleLinks": 1,
+        "headings": [
+          "H1: This site can’t be reached"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(255, 255, 255)",
+        "fonts": "sans, Arial, sans-serif"
+      },
+      "768": {
+        "status": null,
+        "documentHeight": 900,
+        "consoleErrors": [
+          "navigation: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4173/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4173/\", waiting until \"networkidle\"\u001b[22m\n"
+        ],
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:4173/",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          }
+        ],
+        "title": "127.0.0.1",
+        "bodyTextLength": 162,
+        "visibleLinks": 1,
+        "headings": [
+          "H1: This site can’t be reached"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(255, 255, 255)",
+        "fonts": "sans, Arial, sans-serif"
+      },
+      "1280": {
+        "status": null,
+        "documentHeight": 900,
+        "consoleErrors": [
+          "navigation: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4173/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4173/\", waiting until \"networkidle\"\u001b[22m\n"
+        ],
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:4173/",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          }
+        ],
+        "title": "127.0.0.1",
+        "bodyTextLength": 162,
+        "visibleLinks": 1,
+        "headings": [
+          "H1: This site can’t be reached"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(255, 255, 255)",
+        "fonts": "sans, Arial, sans-serif"
+      },
+      "1920": {
+        "status": null,
+        "documentHeight": 900,
+        "consoleErrors": [
+          "navigation: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4173/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4173/\", waiting until \"networkidle\"\u001b[22m\n"
+        ],
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:4173/",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          }
+        ],
+        "title": "127.0.0.1",
+        "bodyTextLength": 162,
+        "visibleLinks": 1,
+        "headings": [
+          "H1: This site can’t be reached"
+        ],
+        "horizontalOverflow": false,
+        "themeColor": "rgb(255, 255, 255)",
+        "fonts": "sans, Arial, sans-serif"
+      }
+    }
+  }
+}
