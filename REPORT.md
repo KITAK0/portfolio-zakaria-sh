@@ -89,10 +89,9 @@ Reports: `docs/lighthouse-after/` (representative run per URL). Earlier runs mea
 - `pnpm lint` — pass (`--max-warnings=0`).
 - `pnpm test` — 7/7 unit tests pass (content integrity, image rendering, lightbox open/close/filter).
 - `pnpm build` — pass; JS **254.3 kB gzip**, CSS **7.1 kB gzip** (budget 300 kB / 30 kB).
-- Playwright Chromium + mobile Chromium — 16/16 pass: all seven images, keyboard lightbox open/navigate/close, close button, EN/FR axe, CLS < 0.05, both case studies, real 404.
+- Playwright Chromium + mobile Chromium — 16/16 pass locally: all seven images, keyboard lightbox open/navigate/close, close button, EN/FR axe, CLS < 0.05, both case studies, real 404.
+- GitHub Actions CI — **passes** on the branch. The workflow now lives at the repository root (GitHub ignores `.github/workflows` inside `portfolio/`) and runs lint, typecheck, unit tests, build and Playwright on Chromium, Firefox, WebKit and mobile Chromium.
 - Lighthouse CI — all assertions pass on `/` and `/fr`.
-
-Firefox and WebKit are configured in Playwright and CI installs them, but were not installed in this local environment.
 
 ## 4. TODOs requiring owner confirmation
 
@@ -119,26 +118,25 @@ All of these render as muted `TODO:` notes, never as facts. Source: `src/content
 
 No other creative in the set shows a watermark.
 
-## 6. Deployment status
+## 6. Deployment status and the failed check
 
-- Branch `redesign/pro-portfolio` is pushed to `origin`.
+- Branch `redesign/pro-portfolio` is pushed to `origin`; GitHub Actions CI passes.
 - Create the PR here: <https://github.com/KITAK0/portfolio-zakaria-sh/pull/new/redesign/pro-portfolio>.
-- Vercel preview for the production project **built successfully at code commit `cd9b673`**:
-  <https://portfolio-zakaria-sh-3z1z-hkpeqfrva-kitak0s-projects.vercel.app>
-  It is protected by Vercel SSO, so the rendered pages could not be inspected without an account.
-- Later docs-only and empty commits (`3d1234a`, `fe9d8d6`) failed to build on Vercel with no accessible logs. They do not change the application, so the successful `cd9b673` preview is the meaningful build; retry from the Vercel dashboard before merging.
-- Production is still serving the previous build: <https://portfolio-zakaria-sh-3z1z.vercel.app/>.
-- A second, stale Vercel project (`portfolio-zakaria-sh`) is also connected to this repository and fails every preview build. Its own alias returns 404 and it is not the production URL; disconnect it in Vercel to avoid duplicate failing checks.
+- The production Vercel project is **`portfolio-zakaria-sh-3z1z`**. It has built this branch successfully more than once, e.g.:
+  <https://portfolio-zakaria-sh-3z1z-h3ifainhz-kitak0s-projects.vercel.app>
+  Previews are protected by Vercel SSO.
+- The red failed check is caused by a **second, stale Vercel project** named `portfolio-zakaria-sh`. Its own alias returns 404. Both projects are connected to this repository, so every push starts two builds. On a Hobby account only one build runs at a time, so one project regularly loses the build slot and reports failure. When the production project wins the slot, it succeeds.
+- **Fix:** in the Vercel dashboard for team `kitak0s-projects`, open the stale `portfolio-zakaria-sh` project → Settings → Git → Disconnect (or delete the project). Do **not** touch `portfolio-zakaria-sh-3z1z`. Then redeploy the latest commit on the production project, optionally with “Clear build cache”.
+- Production is still serving the previous build: <https://portfolio-zakaria-sh-3z1z.vercel.app/>. It updates when the branch is merged into `main`.
+- A clean local reproduction with Node 26, `pnpm install --frozen-lockfile` and `VERCEL=1 pnpm build` passes.
 
 ## 7. Blockers
 
+- **Stale duplicate Vercel project:** source of the failing check and the intermittent production-project build failures. Disconnect it as described above.
 - **PR not opened:** `gh` CLI is not installed and no GitHub token is available locally. The branch is pushed and the pull-request URL above is ready.
 - **Preview not visually verified:** the successful Vercel preview requires SSO login. Verify it in the Vercel dashboard, then merge to deploy the same production project.
-- **Latest Vercel builds fail:** docs-only/empty commits fail on both connected projects while the code commit succeeded. No build logs are accessible without Vercel authentication; retry from the dashboard.
-- **Stale duplicate Vercel project:** see above. Not the production project, but it produces a failing check on the branch.
 - **Contact mail inactive:** requires `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL`.
-- **Local browser coverage:** Firefox/WebKit are not installed locally; CI installs and runs them.
 
 ## 8. Production URL guarantee
 
-The existing Vercel project and URL <https://portfolio-zakaria-sh-3z1z.vercel.app/> are preserved. No project was renamed or recreated. The production project built this branch successfully at `cd9b673`; merging `redesign/pro-portfolio` into `main` should redeploy the same project and URL once the dashboard build issue is resolved.
+The existing Vercel project and URL <https://portfolio-zakaria-sh-3z1z.vercel.app/> are preserved. No project was renamed or recreated. The production project built the latest branch commit successfully; merging `redesign/pro-portfolio` into `main` should redeploy the same project and URL.
