@@ -16,7 +16,11 @@ export function Contact({ locale }: { locale: Locale }) {
     <Section
       id="contact"
       label={contact.label[locale]}
-      title={contact.title[locale]}
+      title={
+        <span className="inline-block motion-safe:transition-colors motion-safe:duration-500 hover:text-signal">
+          {contact.title[locale]}
+        </span>
+      }
       intro={contact.intro[locale]}
     >
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:gap-16">
@@ -43,7 +47,7 @@ export function Contact({ locale }: { locale: Locale }) {
             ))}
           </dl>
 
-          <div className="border-line bg-surface mt-8 border p-5">
+          <div className="border-line bg-surface mt-8 rounded-card border p-5">
             <p className="text-muted text-[0.62rem] font-semibold tracking-[0.16em] uppercase">
               {locale === "fr" ? "Disponibilité" : "Availability"}
             </p>
