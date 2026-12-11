@@ -147,7 +147,7 @@ export function CaseStudyPage({ study, locale }: { study: CaseStudy; locale: Loc
               </p>
             </div>
             <ArrowUpRight
-              className="text-muted size-8 transition-transform motion-safe:group-hover:translate-x-1 motion-safe:group-hover:-translate-y-1"
+              className="text-muted size-8"
               aria-hidden="true"
             />
           </Link>

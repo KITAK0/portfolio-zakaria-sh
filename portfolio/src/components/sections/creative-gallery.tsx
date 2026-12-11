@@ -1,6 +1,5 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useMemo, useRef, useState } from "react";
 
 import { creativeClients, creatives, type CreativeClient } from "~/content/site";
@@ -17,7 +16,6 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
   const [filter, setFilter] = useState<Filter>("all");
   const [showAll, setShowAll] = useState(false);
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
-  const reduceMotion = useReducedMotion();
   const touchStartX = useRef<number | null>(null);
 
   const visibleCreatives = useMemo(() => creatives.filter((creative) => !creative.hidden), []);
@@ -105,49 +103,35 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
       </div>
 
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
-        <AnimatePresence initial={false}>
-          {displayed.map((creative) => (
-            <motion.button
-              key={creative.slug}
-              type="button"
-              layout
-              initial={{ opacity: 0, y: reduceMotion ? 0 : 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, scale: reduceMotion ? 1 : 0.97 }}
-              transition={{ duration: reduceMotion ? 0 : 0.28 }}
-              onClick={() => openCreative(creative.slug)}
-              data-testid="creative-thumbnail"
-              aria-haspopup="dialog"
-              className="group block text-left focus-visible:outline-offset-4"
-            >
-              <motion.div
-                layoutId={`creative-${creative.slug}`}
-                className="relative aspect-square overflow-hidden rounded-card border border-line bg-[#11120e]"
-              >
-                <CreativePicture
-                  slug={creative.slug}
-                  alt={creative.alt[locale]}
-                  sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 46vw"
-                  fill
-                  fit="contain"
-                  className="motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.02]"
-                />
-              </motion.div>
-              <div className="mt-3 flex items-start justify-between gap-3">
-                <div>
-                  <p className="text-muted text-[0.6rem] font-semibold tracking-[0.14em] uppercase">
-                    {creative.client}
-                  </p>
-                  <p className="mt-1 text-sm leading-tight font-medium">{creative.title[locale]}</p>
-                </div>
-                <ArrowRight
-                  className="text-muted mt-0.5 size-4 shrink-0 transition-transform motion-safe:group-hover:translate-x-1"
-                  aria-hidden="true"
-                />
+        {displayed.map((creative) => (
+          <button
+            key={creative.slug}
+            type="button"
+            onClick={() => openCreative(creative.slug)}
+            data-testid="creative-thumbnail"
+            aria-haspopup="dialog"
+            className="group block text-left focus-visible:outline-offset-4"
+          >
+            <div className="relative aspect-square overflow-hidden rounded-card border border-line bg-[#11120e]">
+              <CreativePicture
+                slug={creative.slug}
+                alt={creative.alt[locale]}
+                sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 46vw"
+                fill
+                fit="contain"
+              />
+            </div>
+            <div className="mt-3 flex items-start justify-between gap-3">
+              <div>
+                <p className="text-muted text-[0.6rem] font-semibold tracking-[0.14em] uppercase">
+                  {creative.client}
+                </p>
+                <p className="mt-1 text-sm leading-tight font-medium">{creative.title[locale]}</p>
               </div>
-            </motion.button>
-          ))}
-        </AnimatePresence>
+              <ArrowRight className="text-muted mt-0.5 size-4 shrink-0" aria-hidden="true" />
+            </div>
+          </button>
+        ))}
       </div>
 
       {!showAll && filtered.length > INITIAL_COUNT ? (
@@ -225,11 +209,8 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
 
               <div className="relative flex min-h-0 flex-1 items-center justify-center">
                 {active ? (
-                  <motion.div
-                    key={active.slug}
-                    layoutId={`creative-${active.slug}`}
-                    transition={{ duration: reduceMotion ? 0 : 0.38, ease: [0.22, 1, 0.36, 1] }}
-                    className="border-background/15 max-w-full overflow-hidden border bg-[#11120e]"
+                  <div
+                    className="border-background/15 max-w-full overflow-hidden rounded-card border bg-[#11120e]"
                     style={{ width: "min(100%, calc(100dvh - 11rem))", aspectRatio: "1 / 1" }}
                   >
                     <CreativePicture
@@ -241,7 +222,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
                       priority
                       pictureClassName="block h-full w-full"
                     />
-                  </motion.div>
+                  </div>
                 ) : null}
               </div>
 

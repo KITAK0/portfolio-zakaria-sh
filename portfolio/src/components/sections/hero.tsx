@@ -17,7 +17,7 @@ export function Hero({ locale }: { locale: Locale }) {
             {hero.kicker[locale]}
           </p>
 
-          <h1 className="mt-7 max-w-3xl font-serif text-[clamp(3.6rem,9vw,8.5rem)] leading-[0.86] tracking-[-0.035em]">
+          <h1 className="hero-reveal mt-7 max-w-3xl font-serif text-[clamp(3.6rem,9vw,8.5rem)] leading-[0.86] tracking-[-0.035em]">
             {hero.headline[locale]}
           </h1>
 

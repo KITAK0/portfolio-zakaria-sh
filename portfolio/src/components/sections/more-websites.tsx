@@ -20,7 +20,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
           {locale === "fr" ? "Autres sites" : "More websites"}
         </h2>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="scroll-reveal mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {moreWebsites.map((website) =>
             website.screens ? (
               <button
@@ -37,7 +37,6 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
                       sizes="(min-width: 1024px) 22vw, (min-width: 640px) 45vw, 92vw"
                       fill
                       fit="contain"
-                      className="motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.02]"
                     />
                   </div>
                 </div>
@@ -48,10 +47,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
                       {website.category[locale]}
                     </p>
                   </div>
-                  <ArrowUpRight
-                    className="text-muted mt-0.5 size-4 shrink-0 transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
+                  <ArrowUpRight className="text-muted mt-0.5 size-4 shrink-0" aria-hidden="true" />
                 </div>
               </button>
             ) : (
@@ -68,10 +64,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
                     {website.category[locale]}
                   </p>
                 </div>
-                <ArrowUpRight
-                  className="text-muted self-end size-4 transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
-                  aria-hidden="true"
-                />
+                <ArrowUpRight className="text-muted self-end size-4" aria-hidden="true" />
               </a>
             ),
           )}
@@ -113,7 +106,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
             <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-4 md:px-8 md:pb-8">
               {active?.screens ? (
                 <figure className="border-line bg-raised mx-auto max-w-5xl rounded-card border p-2 shadow-sm md:p-3">
-                  <div className="border-line overflow-hidden rounded-xl border">
+                  <div className="border-line overflow-hidden rounded-card border">
                     <div className="border-line bg-surface flex items-center gap-2 border-b px-3 py-2.5">
                       <span className="flex gap-1.5" aria-hidden="true">
                         <span className="bg-line size-2 rounded-full" />

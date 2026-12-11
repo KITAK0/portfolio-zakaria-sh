@@ -63,7 +63,6 @@ export function SelectedWork({ locale }: { locale: Locale }) {
                       alt={study.coverAlt[locale]}
                       sizes="(min-width: 768px) 46vw, 92vw"
                       fill
-                      className="transition-transform duration-700 group-hover:scale-[1.03]"
                     />
                   ) : null}
                 </div>

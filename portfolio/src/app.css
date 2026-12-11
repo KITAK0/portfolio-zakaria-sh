@@ -177,3 +177,38 @@
     transition: none;
   }
 }
+
+/* Signature effects: one hero reveal and one subtle scroll reveal. */
+@keyframes hero-reveal {
+  from {
+    transform: translateY(0.55em);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes scroll-reveal {
+  from {
+    transform: translateY(1.25rem);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-reveal {
+    animation: hero-reveal 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scroll-reveal {
+      animation: scroll-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
