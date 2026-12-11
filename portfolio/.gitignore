@@ -39,3 +39,4 @@ test-results
 
 # React Router typegen
 .react-router
+.env*

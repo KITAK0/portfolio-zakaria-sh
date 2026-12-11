@@ -57,8 +57,8 @@ export function About({ locale }: { locale: Locale }) {
         </aside>
 
         <div>
-          <div className="grid gap-6 md:grid-cols-2">
-            {about.paragraphs.map((paragraph) => (
+          <div className="max-w-2xl">
+            {about.paragraphs.slice(1).map((paragraph) => (
               <p
                 key={paragraph.en}
                 className="text-muted text-sm leading-7 md:text-base md:leading-8"
