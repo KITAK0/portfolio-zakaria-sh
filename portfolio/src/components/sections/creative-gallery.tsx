@@ -118,7 +118,6 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
               onClick={() => openCreative(creative.slug)}
               data-testid="creative-thumbnail"
               aria-haspopup="dialog"
-              aria-label={`${locale === "fr" ? "Ouvrir" : "Open"} ${creative.title[locale]}`}
               className="group block text-left focus-visible:outline-offset-4"
             >
               <motion.div
