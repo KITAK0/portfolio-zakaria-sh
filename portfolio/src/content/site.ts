@@ -770,6 +770,54 @@ export function claimValue<T>(claim: Claim<T>): T | null {
   return claim.status === "confirmed" ? claim.value : null;
 }
 
+export type MoreWebsite = {
+  readonly domain: string;
+  readonly category: Localized;
+  readonly screens?: {
+    readonly desktop: string;
+    readonly full: string;
+  };
+};
+
+export const moreWebsites: MoreWebsite[] = [
+  {
+    domain: "ecristonhymne.com",
+    category: { en: "Custom songs", fr: "Chansons sur mesure" },
+    screens: { desktop: "ecristonhymne-desktop", full: "ecristonhymne-full" },
+  },
+  {
+    domain: "nextshift.ai",
+    category: { en: "AI platform", fr: "Plateforme IA" },
+  },
+  {
+    domain: "soleyoutdoor.com",
+    category: { en: "Outdoor furniture", fr: "Mobilier extérieur" },
+    screens: { desktop: "soley-outdoor-desktop", full: "soley-outdoor-full" },
+  },
+  {
+    domain: "excel-clean.ma",
+    category: { en: "Cleaning services", fr: "Nettoyage" },
+  },
+  {
+    domain: "archibs.ma",
+    category: { en: "Architecture studio", fr: "Studio d'architecture" },
+  },
+  {
+    domain: "nomad.surf",
+    category: { en: "Surf camp", fr: "Camp de surf" },
+    screens: { desktop: "nomad-surf-desktop", full: "nomad-surf-full" },
+  },
+  {
+    domain: "mabelka.com",
+    category: { en: "Outsourcing & recruitment", fr: "Externalisation et recrutement" },
+    screens: { desktop: "mabelka-desktop", full: "mabelka-full" },
+  },
+  {
+    domain: "dcarbonize.com",
+    category: { en: "Carbon consulting", fr: "Conseil carbone" },
+  },
+];
+
 export function publishedCaseStudies(): CaseStudy[] {
   return caseStudies.filter((study) => study.status === "published");
 }

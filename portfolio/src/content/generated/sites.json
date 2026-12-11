@@ -24,7 +24,7 @@
     "width": 1440,
     "height": 4935,
     "aspectRatio": 0.2918,
-    "blurDataURL": "data:image/webp;base64,UklGRgACAABXRUJQVlA4IPQBAADwCgCdASoYAFIAPu1oq06ppiQiKrQN+TAdiWMAwyvkr2nfTLHOpij2QXL/lVazeFtJ/BJrxyBHpljqUhgyIEHWGscgYHzGEP9Nig8lt7IeR1MeQUUlZpkBdFIWy7zpOfAA/uxDjiTmZ+yxj2ncSKXRDq/BTcHmJ02eWQt6ADE4+WGvmfv+Qqf6a/7ggJrl3NtKFKr5NELzugOmPWZG60ZDTg2h2X4HBXD+lP8QyOwUH+jj52LzKXRAwXbGwzSrpd32CKcWS8M8xOY2Fgg2MraRN4rrzQc8SRj7O9AJJkDUDUKw5ryy3PYnIkehM3EzQbe2HIKjDXktG6EBHceZlQdYTNiNj4lI+/PFQmd94Fr4rS1YqOiBY/xNEgQsmsI37Np7ZfKAXa6u7KGNcD6xoJ/+3iVj9om4VEcM//hrmmRwcc+/oOGa5khQ4AUFDdkixM+f7Dt+V9Gs5CGIxO4yup9bh+ky54YHlJB5zUgQAfO5qi5VlqGCS8cLqvpgvLKHUimKmKlhnSx1DxFuWHLHDSW3r4HX60n1yIKdihwwJ1w/4WNp1i707VA1suv6V+qxL7aVIAyyd9+hKLJJHsIzhkH71DAZI78QWY1JGNsbfSA5AvkFi4OzNv1qx2Mlhm7VG36sqWIMZGr8QT4JDqw+XgxgH+AAAA==",
+    "blurDataURL": "data:image/webp;base64,UklGRvwBAABXRUJQVlA4IPABAABwCwCdASoYAFIAPulcqE2pJSQiMrbcySAdCWMAvgQGKWXNDYmWV69viuN3OGxLoCQsdZwQP982Bo+y9fNxHLD1b351nmEIWlC6msTdTZellmXrTrbkw5QX2mJPPpBosKw6fLmAAP7pWGOyobMXu5Dhw+pMduxtQPAHF2x5i4pRqEUDB7fWHuEKvJ0TlokAYNnPK9zpk4JeIDzlxHmjm8hKY6lBxW+b/GnKQIEoeIkfwmW+LgYaaQ58XIKlvSX3NCxW2fFa0nJsyWp4jlHhpcyub/hINI3AuZn2wYMN32S7iW5Ok1SMmk0tElZyR/4kVBVkKM3F7XHZLac95tmMip9/KsRMspQ3r5iT9dwYSgTbkQ4IXgTwZCxy1LiEQJUY9v9HWUJM8mouHFPL4IrAi+MLbkqFiPrxcKstsNNjKdZH+gkY2Dbe0loGV99/4vLzjus6QqsWSV7pPsweNhNoq37xV7JDMSTk+LUZoOhOSb0R16lvCQOL0oDrzFwGANFvV0jyat5yJ6FdHzpPlORH1q8BN1gCzoAoBVom82uvzykvi2WtjuvUKpcLu/jj9TIS1oenrOg5lXlRG4GTT+wtCDyPsyv8C0pN6JJMyZntWzxaNnXmbm6+CRk0j2V4QdjRtyL75uIjj2c4HLlb7RzQUxgA",
     "blurFile": "/work/sites/chez-massimo-full-blur.webp",
     "renditions": [
       {
@@ -51,6 +51,46 @@
         "width": 640,
         "avif": "/work/sites/chez-massimo-mobile-640.avif",
         "webp": "/work/sites/chez-massimo-mobile-640.webp"
+      }
+    ]
+  },
+  "ecristonhymne-desktop": {
+    "slug": "ecristonhymne-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoYAA8APu1iqk2ppaQiMAgBMB2JaQAD4ppgC2NWF+6cKKKhd7jdgAD+/fiivB8URu6y/p9BXrZY+H38fZK0lf1NxeSe++TxCvfcdvl4y8jhtzC9oJaW/nDQL6VlEDnveiHIqGTGqlYt7qjH6QtRQHc0O1k4NNjfMYGbLh4OCA0Lbdbdqz4wAAAA",
+    "blurFile": "/work/sites/ecristonhymne-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/ecristonhymne-desktop-640.avif",
+        "webp": "/work/sites/ecristonhymne-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/ecristonhymne-desktop-1280.avif",
+        "webp": "/work/sites/ecristonhymne-desktop-1280.webp"
+      }
+    ]
+  },
+  "ecristonhymne-full": {
+    "slug": "ecristonhymne-full",
+    "width": 3410,
+    "height": 41004,
+    "aspectRatio": 0.0832,
+    "blurDataURL": "data:image/webp;base64,UklGRqQBAABXRUJQVlA4IJgBAABQCwCdASoYACEBPu1yrlOppqOip5OZGTAdiWkACBk4gW/gFN/p21I4IAICHdyrrOEcCnOn9FIMtFMPq9Pu6sjcx5tD0n+0gXGmo+OyoI5N0L0ua683fwX6gVWEm8x0SPqefqgA/vHgVR2XCHicmD2Obf6ty5yET7ogRQHkukDIZgTU6DW16LYsmn6cY2480yKO88wMKyP9in8B2QsjWZI7vFz5rinrmGWWUVR6Qlt+8SI+ywF9B2HMmsMonl2uFgqWZOV+Yr2yNv4QvI1Y2VahTC7vvaLIaTQde0NwL0T+dFN6UIlLApki7SVw+fEWJzSr3tZUk6Yxn+eX9e+KqfRMCq0isLZ3Oy/NVfTYD2wkopNzXes64R1hs/LllWvpGhU2kY98lkHcaPPGfAHcDJwIKmnUjl3FmxK23NtIKlTTLeGHo59ykDDF0+PWt97xhJLpG3/9zt+xlOlsi7gabMAuOw93nGBQ9s3dVZqI5C6mEfI016YgZq6lLncp/t8yTvujDhzxbi5wgGu5VGFXspj9UQ/1qwgAAAA=",
+    "blurFile": "/work/sites/ecristonhymne-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/ecristonhymne-full-640.avif",
+        "webp": "/work/sites/ecristonhymne-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/ecristonhymne-full-1280.avif",
+        "webp": "/work/sites/ecristonhymne-full-1280.webp"
       }
     ]
   },
@@ -134,7 +174,7 @@
     "width": 1440,
     "height": 4075,
     "aspectRatio": 0.3534,
-    "blurDataURL": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAACwBwCdASoYAEQAPu1qp08ppiMiMBM7MTAdiWdUwFu9Ef0ksJWMZd1UerKLGsQZvkcTdeDOuedBp8B+uk9koLV+gZQoXEXgAP7VF9vxCIK9lEC+DB3fIEs6MsVQQlkmJaqHSU3Ru+phPVr4ETx1+IVyLpHwJ2DIW0aCqaJPqnFI7CQb7hTnz4vKnTU1dSsFQ4lYkIILpMXyawLC+cTxwTrDC6n1/KrG2NYjDHOgYIKdnli6EXrcWO2uBSKPMWy1BwJLhYxjMqKLTmmaAzMuyOP8qo8Fk8cPsqPpoQcHEpvyLNwHUJoIaMO6RqYEjux+ja0hppj4fQvcThhHeJSP0SxVAAA=",
+    "blurDataURL": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAAAQCACdASoYAEQAPu1opk6ppiMiMBZrMTAdiWUAxkN+7xZCTTNNNbKaOW4ADTLrSULIRzvFMfXosvCjPwt2wCtbrfpA/PHarZAAAP7GB5KJvrMh85zK3DUs0YpLndtC7L85+HXRlofDA7HGj2rvnrytKoT0TaN9ESfXuag/ff0IaDTmhtfTD3mzTtcKrP0KNP8y57edzSw27THgelsOII2AfZHS9AB1nnhReRBYvIiznqAKZNqpsuKV7cBghs+aQgup57jj/y0lpy7mfPMuo4a6Cq12C4m2Ig28R/yWwgHMzLNFB3OeopLMsea0EL9obCgSAD9VHpLIp2DYz/tEzZc0AKrz1cq+ExNSi+lPNrSdst/ZzUuFo4UupyJJ61gOAAA=",
     "blurFile": "/work/sites/kh-global-tax-advisory-full-blur.webp",
     "renditions": [
       {
@@ -161,6 +201,126 @@
         "width": 640,
         "avif": "/work/sites/kh-global-tax-advisory-mobile-640.avif",
         "webp": "/work/sites/kh-global-tax-advisory-mobile-640.webp"
+      }
+    ]
+  },
+  "mabelka-desktop": {
+    "slug": "mabelka-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAA8APu1kqU2ppaQiMAgBMB2JZACdACHEjP4AG3yXJaCQAAD+38Uy4JoMzJUFNR3bcouZwQsSx7H4jFFANeUvV/+vqlDZJCTPmHRRDd2XiyHxsy22qNw5WH9E1c4/g8pk/SmV1/J68ul6Gun5Ifn5fCqpwAAA",
+    "blurFile": "/work/sites/mabelka-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/mabelka-desktop-640.avif",
+        "webp": "/work/sites/mabelka-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/mabelka-desktop-1280.avif",
+        "webp": "/work/sites/mabelka-desktop-1280.webp"
+      }
+    ]
+  },
+  "mabelka-full": {
+    "slug": "mabelka-full",
+    "width": 1440,
+    "height": 7263,
+    "aspectRatio": 0.1983,
+    "blurDataURL": "data:image/webp;base64,UklGRnwBAABXRUJQVlA4IHABAABwCgCdASoYAHkAPu1kqU2ppaOiLhbdUTAdiWUA0MwMqfzh+Sj3QdC+lc+E7EEd+S3nLejY4rfpNf0VHYJat/2PEzW5hemkI7voZzgz7B00sPNe5UFBMUxU3MqaIAD+38Uy4JoMzJUFNR3bco3ZVnGmP5Q6b++mIHfWkaojaVICag2XJCztycqiit8sTHnZ2vB1/J3GbpzmA14Fkp6aoFoWitIbNC2BK4KtSMaBQ9pRoRuoArd6uCZCfzJL77+raHZ43virFqmAsKNbE58X9RKe3XgTnxpftfbb3N1VRICilki+gf771lL+qtCIS1s5Lpuhjsqo/KVLOduhhr6dMZ3bcc8/S9vfG52ueNn59hZ4WpRKO80aaLqhvPgNbXlOicoJOmRbaTiBk3mfsDn99xHng2hBckvLQfwm1pQZsRLXf7vlUk7jztd1KistZBZ3V89LNEzKnog8i6mj301SJTc2BTGSgKitE3F9pJ/+5vgAAA==",
+    "blurFile": "/work/sites/mabelka-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/mabelka-full-640.avif",
+        "webp": "/work/sites/mabelka-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/mabelka-full-1280.avif",
+        "webp": "/work/sites/mabelka-full-1280.webp"
+      }
+    ]
+  },
+  "nomad-surf-desktop": {
+    "slug": "nomad-surf-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYAA8APu1iqk2ppaQiMAgBMB2JQBOgA3E9q9TdWGoVWXtwAP6AJaGChlqTEC6E2cS7iDueHkatVZTs+5toB4xOwmk4O9AWBgS+V3iIS4AVxc2uodzwemI8g+XRes/dAUqr/4zQ+M6rYZNFAsL9nBv6WUPElvnDzpmM/HDB22DQM3Litzc53WAm4OAAAA==",
+    "blurFile": "/work/sites/nomad-surf-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/nomad-surf-desktop-640.avif",
+        "webp": "/work/sites/nomad-surf-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/nomad-surf-desktop-1280.avif",
+        "webp": "/work/sites/nomad-surf-desktop-1280.webp"
+      }
+    ]
+  },
+  "nomad-surf-full": {
+    "slug": "nomad-surf-full",
+    "width": 1440,
+    "height": 7206,
+    "aspectRatio": 0.1998,
+    "blurDataURL": "data:image/webp;base64,UklGRh4CAABXRUJQVlA4IBICAACQCwCdASoYAHgAPuVgpE2pJaMiMfjtsSAciWMAvJxzLkA3uA9JPMlmnzOeSRbLrRv75T6IkmhrT7RKvkJVjTu61D5dU0ipK826CS8yrO88kUQZPe+cmenNzQNQrbaoudIp1enOoAD+gCWhgoZaj1XSwtP/9sl9mD/6xYo7eB2OIuN3vht4YvXeTf9AhjvyCy9PxASeWc22slz4gSS/egzI8jW+4mKbMFmL9eu1hUnE9R2OBxaMsnFw3tcr0UqILAgZI+vj/GgrRPLKKm5GSyruL5KnrZvy2HWzkXB3lANybYPILH69jpzGObzQUge/z0F/oYWb6LNvRdwhh4OKyFkTt3JLbfsAI745fLBTd6VOf+T1eWvwnZhq2sSkOl4dagvFan3yD/ZDYY6YH9MZ1L52VePReqAK/p8+EpvywFAqMuUoQuSCGYVOTI/hXH72wN09JmlKJfUxGrz83GN5ldMZQKN5pKWdyD5RIk5eqwyE4I/D0S8uK6uCIGuzvSSEcxStyLj+by0EsiEfxVJWlR4dNP+7NvKezSZcUZTI1c+k2q4yLuhfNPNMESau38I/D22YbZ1m/Wz623F5PTzvWnM0qN+xB7NhbNeyFFUIAnZiugVkDJnzkwp2GUCscNYwexqeGYITfJYmWhQYxngXFcV5l3ZIxGj/sRVyIzZ6oxVJWFkWXx5GBb+4GFR592NbRGAgAA==",
+    "blurFile": "/work/sites/nomad-surf-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/nomad-surf-full-640.avif",
+        "webp": "/work/sites/nomad-surf-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/nomad-surf-full-1280.avif",
+        "webp": "/work/sites/nomad-surf-full-1280.webp"
+      }
+    ]
+  },
+  "soley-outdoor-desktop": {
+    "slug": "soley-outdoor-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JZQDMHYyoz88yEfLwtRS7EC+rCukJwAD+GI3PIGIoeD7sqDLk0hbR4ql9bkIdAx2STJDo5vQprjt79L43X3TgviOIB72crliHf+/FR8h5NvCwxnjBPrY1lBSD6WKDYSQr1PcFoOVfUvTMwspmToxhEXYayTpqUgYw24rVwGhBYWeTo+aVqCb0K5AAAA==",
+    "blurFile": "/work/sites/soley-outdoor-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/soley-outdoor-desktop-640.avif",
+        "webp": "/work/sites/soley-outdoor-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/soley-outdoor-desktop-1280.avif",
+        "webp": "/work/sites/soley-outdoor-desktop-1280.webp"
+      }
+    ]
+  },
+  "soley-outdoor-full": {
+    "slug": "soley-outdoor-full",
+    "width": 1440,
+    "height": 3979,
+    "aspectRatio": 0.3619,
+    "blurDataURL": "data:image/webp;base64,UklGRloBAABXRUJQVlA4IE4BAADQBwCdASoYAEIAPu1ur08ppySmqbqraTAdiWcA1FQLtZsmprEHAgYspGtzsNcwM/QcPkAsWmzN7vpWsbdP0Uf9mVT6ojtQAAD+GFZ/MaNLU9W/OWR/YSVm2Zh9zetSOiLpDqkO22GPGe9l0iDq5QYBTgO8wO2brv6wkjKmdPaHChPjD2L8uclV6NayY4mvfx3wcw6WYYGav+6l+JRlVokaGZ1FkxVhB49IvzS2CwIvExiJmla6Fii/H7vK8z5R7zWisrkFQjWLgHcRylon94U5MN8+0iocsukvOptys7Tnybp6+tMuckWx4X+zBelLE/KRuFTogSZkzvaInCabWesQTx4X498d0JLUPP+6fUPgxTBYHW2oe7mpB6+L3vWIU++7hwvBcFZxLW9tSgbAe+nNSYZDSemBys/+jcohIUcnpOoGVlnJCgmTdgGXUiAA",
+    "blurFile": "/work/sites/soley-outdoor-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/soley-outdoor-full-640.avif",
+        "webp": "/work/sites/soley-outdoor-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/soley-outdoor-full-1280.avif",
+        "webp": "/work/sites/soley-outdoor-full-1280.webp"
       }
     ]
   }

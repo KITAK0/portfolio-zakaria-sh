@@ -12,6 +12,7 @@ type Site = {
   slug: string;
   url: string;
   label: string;
+  category?: string;
 };
 
 const sites: Site[] = [
@@ -22,6 +23,17 @@ const sites: Site[] = [
     url: "https://khglobaltaxadvisory.ma/",
     label: "khglobaltaxadvisory.ma",
   },
+];
+
+const moreSites: Site[] = [
+  { slug: "ecristonhymne", url: "https://ecristonhymne.com/", label: "ecristonhymne.com", category: "Custom songs" },
+  { slug: "nextshift", url: "https://nextshift.ai/", label: "nextshift.ai", category: "AI platform" },
+  { slug: "soley-outdoor", url: "https://soleyoutdoor.com/", label: "soleyoutdoor.com", category: "Outdoor furniture" },
+  { slug: "excel-clean", url: "https://excel-clean.ma/", label: "excel-clean.ma", category: "Cleaning services" },
+  { slug: "archibs", url: "https://archibs.ma/", label: "archibs.ma", category: "Architecture studio" },
+  { slug: "nomad-surf", url: "https://nomad.surf/", label: "nomad.surf", category: "Surf camp" },
+  { slug: "mabelka", url: "https://mabelka.com/", label: "mabelka.com", category: "Outsourcing & recruitment" },
+  { slug: "dcarbonize", url: "https://dcarbonize.com/", label: "dcarbonize.com", category: "Carbon consulting" },
 ];
 
 const cookieText =
@@ -195,11 +207,74 @@ async function captureSite(browser: Browser, site: Site) {
   }
 }
 
+async function captureMoreSite(browser: Browser, site: Site) {
+  const context = await browser.newContext({
+    viewport: { width: 1440, height: 900 },
+    deviceScaleFactor: 2,
+    locale: "fr-FR",
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(20_000);
+  let fullContext: Awaited<ReturnType<Browser["newContext"]>> | null = null;
+
+  try {
+    const response = await page.goto(site.url, { waitUntil: "domcontentloaded", timeout: 45_000 });
+    if (!response || response.status() >= 400) {
+      throw new Error(`HTTP ${response?.status() ?? "no response"}`);
+    }
+    await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
+    await page.waitForTimeout(1_200);
+    await dismissCookies(page);
+    await hideOverlays(page);
+    await primePage(page);
+    await dismissCookies(page);
+    await hideOverlays(page);
+    await page.waitForTimeout(300);
+
+    const desktopFile = path.join(outDir, `${site.slug}-desktop.png`);
+    await page.screenshot({ path: desktopFile, animations: "disabled" });
+    await assertNotBlank(desktopFile);
+    await context.close();
+
+    fullContext = await browser.newContext({
+      viewport: { width: 1440, height: 900 },
+      deviceScaleFactor: 1,
+      locale: "fr-FR",
+    });
+    const fullPage = await fullContext.newPage();
+    fullPage.setDefaultTimeout(20_000);
+    await fullPage.goto(site.url, { waitUntil: "domcontentloaded", timeout: 45_000 });
+    await fullPage.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
+    await fullPage.waitForTimeout(1_200);
+    await dismissCookies(fullPage);
+    await hideOverlays(fullPage);
+    await primePage(fullPage);
+    await dismissCookies(fullPage);
+    await hideOverlays(fullPage);
+    await fullPage.waitForTimeout(300);
+
+    const fullFile = path.join(outDir, `${site.slug}-full.png`);
+    await fullPage.screenshot({ path: fullFile, fullPage: true, animations: "disabled" });
+    await assertNotBlank(fullFile);
+    console.log(`[ok] ${site.slug}`);
+  } catch (error) {
+    console.warn(
+      `[failed] ${site.slug}: ${error instanceof Error ? error.message : String(error)}`,
+    );
+  } finally {
+    await context.close().catch(() => undefined);
+    await fullContext?.close().catch(() => undefined);
+  }
+}
+
 async function main() {
   await mkdir(outDir, { recursive: true });
   const browser = await chromium.launch();
   for (const site of sites) {
     await captureSite(browser, site);
+  }
+  for (const site of moreSites) {
+    await captureMoreSite(browser, site);
   }
   await browser.close();
 }
