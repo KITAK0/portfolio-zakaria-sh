@@ -49,11 +49,7 @@ export function SelectedWork({ locale }: { locale: Locale }) {
                   </div>
                 ) : null}
 
-                <div
-                  className={`bg-surface relative overflow-hidden [container-type:size] ${
-                    isSocial ? "aspect-[4/3]" : "aspect-[16/11]"
-                  }`}
-                >
+                <div className="bg-surface relative aspect-[16/11] overflow-hidden [container-type:size]">
                   {study.screens ? (
                     <SitePicture
                       slug={study.screens.full}
