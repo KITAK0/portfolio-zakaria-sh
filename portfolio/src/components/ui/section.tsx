@@ -32,12 +32,12 @@ export function Section({
         >
           <div>
             <p className="label">{label}</p>
-            <h2 className="mt-4 max-w-xl font-serif text-[clamp(2.4rem,5vw,4.6rem)] leading-[0.95] tracking-[-0.02em]">
+            <h2 className="mt-4 max-w-xl text-balance font-serif text-[clamp(2.4rem,5vw,4.6rem)] leading-[0.95] tracking-[-0.02em]">
               {title}
             </h2>
           </div>
           {intro ? (
-            <div className="text-muted max-w-xl text-sm leading-7 md:text-base">{intro}</div>
+            <div className="text-muted max-w-xl text-pretty text-sm leading-7 md:text-base">{intro}</div>
           ) : null}
         </div>
         {children}

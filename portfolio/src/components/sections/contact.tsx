@@ -47,7 +47,7 @@ export function Contact({ locale }: { locale: Locale }) {
             ))}
           </dl>
 
-          <div className="border-line bg-surface mt-8 rounded-card border p-5">
+          <div className="border-line bg-surface mt-8 rounded-card border p-4">
             <p className="text-muted text-[0.62rem] font-semibold tracking-[0.16em] uppercase">
               {locale === "fr" ? "Disponibilité" : "Availability"}
             </p>
