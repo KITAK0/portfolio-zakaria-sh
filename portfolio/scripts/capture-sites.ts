@@ -46,6 +46,48 @@ async function dismissCookies(page: Page) {
   }
 }
 
+const overlayCss = `
+  iframe,
+  [id*="cookie" i], [class*="cookie" i],
+  [id*="consent" i], [class*="consent" i],
+  [id*="whatsapp" i], [class*="whatsapp" i],
+  [id*="chat" i], [class*="chat" i],
+  [id*="popup" i], [class*="popup" i],
+  [id*="cookie-banner" i], [class*="cookie-banner" i] {
+    display: none !important;
+  }
+`;
+
+async function hideOverlays(page: Page) {
+  await page.addStyleTag({ content: overlayCss }).catch(() => undefined);
+  await page.evaluate(() => {
+    const viewportWidth = window.innerWidth;
+    const viewportHeight = window.innerHeight;
+    for (const element of document.querySelectorAll<HTMLElement>("body *")) {
+      const style = window.getComputedStyle(element);
+      if (style.position !== "fixed") continue;
+      if (element.closest('header, nav, [role="banner"]')) continue;
+      const rect = element.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) continue;
+      const looksLikeHeader =
+        rect.width > viewportWidth * 0.6 &&
+        rect.height > viewportHeight * 0.5 &&
+        Boolean(element.querySelector("nav, header"));
+      if (looksLikeHeader) continue;
+      element.style.setProperty("display", "none", "important");
+    }
+  });
+  await page.waitForTimeout(350);
+}
+
+async function assertNotBlank(file: string) {
+  const stats = await sharp(file).stats();
+  const spread = Math.max(...stats.channels.map((channel) => channel.stdev));
+  if (spread < 6) {
+    throw new Error(`Screenshot looks blank (spread ${spread.toFixed(2)})`);
+  }
+}
+
 async function primePage(page: Page) {
   const height = await page.evaluate(() => document.documentElement.scrollHeight);
   for (let y = 0; y < height; y += 700) {
@@ -96,20 +138,28 @@ async function captureSite(browser: Browser, site: Site) {
     await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
     await page.waitForTimeout(1_500);
     await dismissCookies(page);
+    await hideOverlays(page);
     await page.waitForTimeout(700);
     await primePage(page);
     await dismissCookies(page);
+    await hideOverlays(page);
     await page.waitForTimeout(400);
 
-    await page.screenshot({ path: path.join(outDir, `${site.slug}-desktop.png`), animations: "disabled" });
+    const desktopFile = path.join(outDir, `${site.slug}-desktop.png`);
+    await page.screenshot({ path: desktopFile, animations: "disabled" });
+    await assertNotBlank(desktopFile);
 
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(800);
     await dismissCookies(page);
+    await hideOverlays(page);
     await primePage(page);
     await dismissCookies(page);
+    await hideOverlays(page);
     await page.waitForTimeout(400);
-    await page.screenshot({ path: path.join(outDir, `${site.slug}-mobile.png`), animations: "disabled" });
+    const mobileFile = path.join(outDir, `${site.slug}-mobile.png`);
+    await page.screenshot({ path: mobileFile, animations: "disabled" });
+    await assertNotBlank(mobileFile);
 
     await context.close();
 
@@ -124,15 +174,19 @@ async function captureSite(browser: Browser, site: Site) {
     await fullPage.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
     await fullPage.waitForTimeout(1_500);
     await dismissCookies(fullPage);
+    await hideOverlays(fullPage);
     await fullPage.waitForTimeout(700);
     await primePage(fullPage);
     await dismissCookies(fullPage);
+    await hideOverlays(fullPage);
     await fullPage.waitForTimeout(400);
+    const fullFile = path.join(outDir, `${site.slug}-full.png`);
     await fullPage.screenshot({
-      path: path.join(outDir, `${site.slug}-full.png`),
+      path: fullFile,
       fullPage: true,
       animations: "disabled",
     });
+    await assertNotBlank(fullFile);
     await fullContext.close();
     console.log(`[ok] ${site.slug}`);
   } catch (error) {
