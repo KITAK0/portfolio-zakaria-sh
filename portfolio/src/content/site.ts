@@ -547,7 +547,7 @@ export const creatives: Creative[] = [
   },
 ];
 
-export const bestCreativeSlug = "morholidays-bresil-rio-sao-paulo-12-jours";
+export const bestCreativeSlug = "morholidays-espagne-barcelone-4-jours";
 
 export type SiteScreens = {
   readonly desktop: string;
@@ -786,21 +786,9 @@ export const moreWebsites: MoreWebsite[] = [
     screens: { desktop: "ecristonhymne-desktop", full: "ecristonhymne-full" },
   },
   {
-    domain: "nextshift.ai",
-    category: { en: "AI platform", fr: "Plateforme IA" },
-  },
-  {
     domain: "soleyoutdoor.com",
     category: { en: "Outdoor furniture", fr: "Mobilier extérieur" },
     screens: { desktop: "soley-outdoor-desktop", full: "soley-outdoor-full" },
-  },
-  {
-    domain: "excel-clean.ma",
-    category: { en: "Cleaning services", fr: "Nettoyage" },
-  },
-  {
-    domain: "archibs.ma",
-    category: { en: "Architecture studio", fr: "Studio d'architecture" },
   },
   {
     domain: "nomad.surf",
@@ -811,10 +799,6 @@ export const moreWebsites: MoreWebsite[] = [
     domain: "mabelka.com",
     category: { en: "Outsourcing & recruitment", fr: "Externalisation et recrutement" },
     screens: { desktop: "mabelka-desktop", full: "mabelka-full" },
-  },
-  {
-    domain: "dcarbonize.com",
-    category: { en: "Carbon consulting", fr: "Conseil carbone" },
   },
 ];
 

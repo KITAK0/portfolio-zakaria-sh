@@ -27,13 +27,9 @@ const sites: Site[] = [
 
 const moreSites: Site[] = [
   { slug: "ecristonhymne", url: "https://ecristonhymne.com/", label: "ecristonhymne.com", category: "Custom songs" },
-  { slug: "nextshift", url: "https://nextshift.ai/", label: "nextshift.ai", category: "AI platform" },
   { slug: "soley-outdoor", url: "https://soleyoutdoor.com/", label: "soleyoutdoor.com", category: "Outdoor furniture" },
-  { slug: "excel-clean", url: "https://excel-clean.ma/", label: "excel-clean.ma", category: "Cleaning services" },
-  { slug: "archibs", url: "https://archibs.ma/", label: "archibs.ma", category: "Architecture studio" },
   { slug: "nomad-surf", url: "https://nomad.surf/", label: "nomad.surf", category: "Surf camp" },
   { slug: "mabelka", url: "https://mabelka.com/", label: "mabelka.com", category: "Outsourcing & recruitment" },
-  { slug: "dcarbonize", url: "https://dcarbonize.com/", label: "dcarbonize.com", category: "Carbon consulting" },
 ];
 
 const cookieText =
