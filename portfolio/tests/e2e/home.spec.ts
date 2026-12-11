@@ -103,13 +103,17 @@ test.describe("home page", () => {
       ["Italset", "/work/italset"],
       ["Chez Massimo", "/work/chez-massimo"],
       ["KH Global Tax Advisory", "/work/kh-global-tax-advisory"],
-      ["MorHolidays", "/work/morholidays"],
     ] as const) {
       await expect(work.getByRole("link", { name: new RegExp(name, "i") })).toHaveAttribute(
         "href",
         href,
       );
     }
+    await expect(work.getByRole("link", { name: /MorHolidays/i })).toHaveAttribute(
+      "href",
+      "/#creative",
+    );
+    await expect(work.getByText("Social creatives")).toBeVisible();
   });
 
   test("never exposes internal status notes", async ({ page }) => {

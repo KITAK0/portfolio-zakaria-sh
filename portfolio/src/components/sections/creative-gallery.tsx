@@ -58,6 +58,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
       label={locale === "fr" ? "Créations" : "Creative work"}
       title={locale === "fr" ? "Créations pour le feed." : "Feed-ready creative."}
     >
+      <span id="creative" aria-hidden="true" />
       <div
         className="mb-8 flex flex-wrap gap-2"
         role="group"
