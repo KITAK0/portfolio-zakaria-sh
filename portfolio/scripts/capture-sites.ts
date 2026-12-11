@@ -1,4 +1,4 @@
-import { mkdir } from "node:fs/promises";
+import { copyFile, mkdir, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -30,6 +30,10 @@ const moreSites: Site[] = [
   { slug: "soley-outdoor", url: "https://soleyoutdoor.com/", label: "soleyoutdoor.com", category: "Outdoor furniture" },
   { slug: "nomad-surf", url: "https://nomad.surf/", label: "nomad.surf", category: "Surf camp" },
   { slug: "mabelka", url: "https://mabelka.com/", label: "mabelka.com", category: "Outsourcing & recruitment" },
+  { slug: "nextshift", url: "https://nextshift.ai/", label: "nextshift.ai", category: "AI platform" },
+  { slug: "excel-clean", url: "https://excel-clean.ma/", label: "excel-clean.ma", category: "Cleaning services" },
+  { slug: "archibs", url: "https://archibs.ma/", label: "archibs.ma", category: "Architecture studio" },
+  { slug: "dcarbonize", url: "https://dcarbonize.com/", label: "dcarbonize.com", category: "Carbon consulting" },
 ];
 
 const cookieText =
@@ -203,6 +207,19 @@ async function captureSite(browser: Browser, site: Site) {
   }
 }
 
+async function applyManualFallback(site: Site) {
+  const manualFile = path.join(outDir, "manual", `${site.label}.png`);
+  try {
+    await stat(manualFile);
+  } catch {
+    return false;
+  }
+  await copyFile(manualFile, path.join(outDir, `${site.slug}-desktop.png`));
+  await copyFile(manualFile, path.join(outDir, `${site.slug}-full.png`));
+  console.log(`[manual] ${site.slug}: using design-sources/screens/manual/${site.label}.png`);
+  return true;
+}
+
 async function captureMoreSite(browser: Browser, site: Site) {
   const context = await browser.newContext({
     viewport: { width: 1440, height: 900 },
@@ -214,12 +231,12 @@ async function captureMoreSite(browser: Browser, site: Site) {
   let fullContext: Awaited<ReturnType<Browser["newContext"]>> | null = null;
 
   try {
-    const response = await page.goto(site.url, { waitUntil: "domcontentloaded", timeout: 45_000 });
+    const response = await page.goto(site.url, { waitUntil: "domcontentloaded", timeout: 90_000 });
     if (!response || response.status() >= 400) {
       throw new Error(`HTTP ${response?.status() ?? "no response"}`);
     }
     await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
-    await page.waitForTimeout(1_200);
+    await page.waitForTimeout(5_000);
     await dismissCookies(page);
     await hideOverlays(page);
     await primePage(page);
@@ -239,9 +256,9 @@ async function captureMoreSite(browser: Browser, site: Site) {
     });
     const fullPage = await fullContext.newPage();
     fullPage.setDefaultTimeout(20_000);
-    await fullPage.goto(site.url, { waitUntil: "domcontentloaded", timeout: 45_000 });
+    await fullPage.goto(site.url, { waitUntil: "domcontentloaded", timeout: 90_000 });
     await fullPage.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
-    await fullPage.waitForTimeout(1_200);
+    await fullPage.waitForTimeout(5_000);
     await dismissCookies(fullPage);
     await hideOverlays(fullPage);
     await primePage(fullPage);
@@ -254,9 +271,12 @@ async function captureMoreSite(browser: Browser, site: Site) {
     await assertNotBlank(fullFile);
     console.log(`[ok] ${site.slug}`);
   } catch (error) {
-    console.warn(
-      `[failed] ${site.slug}: ${error instanceof Error ? error.message : String(error)}`,
-    );
+    const usedManual = await applyManualFallback(site);
+    if (!usedManual) {
+      console.warn(
+        `[failed] ${site.slug}: ${error instanceof Error ? error.message : String(error)}`,
+      );
+    }
   } finally {
     await context.close().catch(() => undefined);
     await fullContext?.close().catch(() => undefined);

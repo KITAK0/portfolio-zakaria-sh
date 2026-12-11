@@ -800,6 +800,22 @@ export const moreWebsites: MoreWebsite[] = [
     category: { en: "Outsourcing & recruitment", fr: "Externalisation et recrutement" },
     screens: { desktop: "mabelka-desktop", full: "mabelka-full" },
   },
+  {
+    domain: "nextshift.ai",
+    category: { en: "AI platform", fr: "Plateforme IA" },
+  },
+  {
+    domain: "excel-clean.ma",
+    category: { en: "Cleaning services", fr: "Nettoyage" },
+  },
+  {
+    domain: "archibs.ma",
+    category: { en: "Architecture studio", fr: "Studio d'architecture" },
+  },
+  {
+    domain: "dcarbonize.com",
+    category: { en: "Carbon consulting", fr: "Conseil carbone" },
+  },
 ];
 
 export function publishedCaseStudies(): CaseStudy[] {

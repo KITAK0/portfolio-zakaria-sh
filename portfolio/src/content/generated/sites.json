@@ -24,7 +24,7 @@
     "width": 1440,
     "height": 4935,
     "aspectRatio": 0.2918,
-    "blurDataURL": "data:image/webp;base64,UklGRvwBAABXRUJQVlA4IPABAABwCwCdASoYAFIAPulcqE2pJSQiMrbcySAdCWMAvgQGKWXNDYmWV69viuN3OGxLoCQsdZwQP982Bo+y9fNxHLD1b351nmEIWlC6msTdTZellmXrTrbkw5QX2mJPPpBosKw6fLmAAP7pWGOyobMXu5Dhw+pMduxtQPAHF2x5i4pRqEUDB7fWHuEKvJ0TlokAYNnPK9zpk4JeIDzlxHmjm8hKY6lBxW+b/GnKQIEoeIkfwmW+LgYaaQ58XIKlvSX3NCxW2fFa0nJsyWp4jlHhpcyub/hINI3AuZn2wYMN32S7iW5Ok1SMmk0tElZyR/4kVBVkKM3F7XHZLac95tmMip9/KsRMspQ3r5iT9dwYSgTbkQ4IXgTwZCxy1LiEQJUY9v9HWUJM8mouHFPL4IrAi+MLbkqFiPrxcKstsNNjKdZH+gkY2Dbe0loGV99/4vLzjus6QqsWSV7pPsweNhNoq37xV7JDMSTk+LUZoOhOSb0R16lvCQOL0oDrzFwGANFvV0jyat5yJ6FdHzpPlORH1q8BN1gCzoAoBVom82uvzykvi2WtjuvUKpcLu/jj9TIS1oenrOg5lXlRG4GTT+wtCDyPsyv8C0pN6JJMyZntWzxaNnXmbm6+CRk0j2V4QdjRtyL75uIjj2c4HLlb7RzQUxgA",
+    "blurDataURL": "data:image/webp;base64,UklGRgACAABXRUJQVlA4IPQBAADwCgCdASoYAFIAPu1oq06ppiQiKrQN+TAdiWMAwyvkr2nfTLHOpij2QXL/lVazeFtJ/BJrxyBHpljqUhgyIEHWGscgYHzGEP9Nig8lt7IeR1MeQUUlZpkBdFIWy7zpOfAA/uxDjiTmZ+yxj2ncSKXRDq/BTcHmJ02eWQt6ADE4+WGvmfv+Qqf6a/7ggJrl3NtKFKr5NELzugOmPWZG60ZDTg2h2X4HBXD+lP8QyOwUH+jj52LzKXRAwXbGwzSrpd32CKcWS8M8xOY2Fgg2MraRN4rrzQc8SRj7O9AJJkDUDUKw5ryy3PYnIkehM3EzQbe2HIKjDXktG6EBHceZlQdYTNiNj4lI+/PFQmd94Fr4rS1YqOiBY/xNEgQsmsI37Np7ZfKAXa6u7KGNcD6xoJ/+3iVj9om4VEcM//hrmmRwcc+/oOGa5khQ4AUFDdkixM+f7Dt+V9Gs5CGIxO4yup9bh+ky54YHlJB5zUgQAfO5qi5VlqGCS8cLqvpgvLKHUimKmKlhnSx1DxFuWHLHDSW3r4HX60n1yIKdihwwJ1w/4WNp1i707VA1suv6V+qxL7aVIAyyd9+hKLJJHsIzhkH71DAZI78QWY1JGNsbfSA5AvkFi4OzNv1qx2Mlhm7VG36sqWIMZGr8QT4JDqw+XgxgH+AAAA==",
     "blurFile": "/work/sites/chez-massimo-full-blur.webp",
     "renditions": [
       {
@@ -77,9 +77,9 @@
   "ecristonhymne-full": {
     "slug": "ecristonhymne-full",
     "width": 3410,
-    "height": 41004,
-    "aspectRatio": 0.0832,
-    "blurDataURL": "data:image/webp;base64,UklGRqQBAABXRUJQVlA4IJgBAABQCwCdASoYACEBPu1yrlOppqOip5OZGTAdiWkACBk4gW/gFN/p21I4IAICHdyrrOEcCnOn9FIMtFMPq9Pu6sjcx5tD0n+0gXGmo+OyoI5N0L0ua683fwX6gVWEm8x0SPqefqgA/vHgVR2XCHicmD2Obf6ty5yET7ogRQHkukDIZgTU6DW16LYsmn6cY2480yKO88wMKyP9in8B2QsjWZI7vFz5rinrmGWWUVR6Qlt+8SI+ywF9B2HMmsMonl2uFgqWZOV+Yr2yNv4QvI1Y2VahTC7vvaLIaTQde0NwL0T+dFN6UIlLApki7SVw+fEWJzSr3tZUk6Yxn+eX9e+KqfRMCq0isLZ3Oy/NVfTYD2wkopNzXes64R1hs/LllWvpGhU2kY98lkHcaPPGfAHcDJwIKmnUjl3FmxK23NtIKlTTLeGHo59ykDDF0+PWt97xhJLpG3/9zt+xlOlsi7gabMAuOw93nGBQ9s3dVZqI5C6mEfI016YgZq6lLncp/t8yTvujDhzxbi5wgGu5VGFXspj9UQ/1qwgAAAA=",
+    "height": 43119,
+    "aspectRatio": 0.0791,
+    "blurDataURL": "data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAAAQCwCdASoYAC8BPu12r1Mpp6Qip5VYkTAdiWkACBRoJqrjuNCWZWrgEKYyVFMb4G7bMApN5nJZVhSj2nNidPmWrj4ncXoSNQIHPy/TWyS3URiSmnYpMEVm6AiTN9D0PXVAAP7x4FUXKyi62kfT5SNWbkwxWu7oOEgHg3V77XImMRMuudxcDimoY42G9H31/fj99qRb34LGL1Qy+ZNUI12a8woq/rNuFwqomkXgI74QZMLPWmdFVRVyP19F2n/1weK3iPx9y0SYD4u/YprGDNfy0kZf0vl+c6f5Iy3KxDpxylBYnBZDVvrd31LkdgAAmFmyMSqhjKT1QKaAQf6nfJ4N/WKB/vHv2itsyRRpZsD2I0bn+RDqQWZaTmTir4zytphOmDu7hRdI1PdqNItg9Nae0j4YQYMlCtVDLAOyQ2nSjV445vzLXiFYOsMZa6DDllWehwWkWPaAX6NpX521Z5HzUT+C7i3oUNDIUapX6onohpRTzNUMbG47s0dvhhhouWTCcuVIUx+GGs2jb82Z5jTifZUCNR3mdhxjGyMILGVAHdPvAXeHtm+bBDLbz0qEAAA=",
     "blurFile": "/work/sites/ecristonhymne-full-blur.webp",
     "renditions": [
       {
@@ -227,9 +227,9 @@
   "mabelka-full": {
     "slug": "mabelka-full",
     "width": 1440,
-    "height": 7263,
-    "aspectRatio": 0.1983,
-    "blurDataURL": "data:image/webp;base64,UklGRnwBAABXRUJQVlA4IHABAABwCgCdASoYAHkAPu1kqU2ppaOiLhbdUTAdiWUA0MwMqfzh+Sj3QdC+lc+E7EEd+S3nLejY4rfpNf0VHYJat/2PEzW5hemkI7voZzgz7B00sPNe5UFBMUxU3MqaIAD+38Uy4JoMzJUFNR3bco3ZVnGmP5Q6b++mIHfWkaojaVICag2XJCztycqiit8sTHnZ2vB1/J3GbpzmA14Fkp6aoFoWitIbNC2BK4KtSMaBQ9pRoRuoArd6uCZCfzJL77+raHZ43virFqmAsKNbE58X9RKe3XgTnxpftfbb3N1VRICilki+gf771lL+qtCIS1s5Lpuhjsqo/KVLOduhhr6dMZ3bcc8/S9vfG52ueNn59hZ4WpRKO80aaLqhvPgNbXlOicoJOmRbaTiBk3mfsDn99xHng2hBckvLQfwm1pQZsRLXf7vlUk7jztd1KistZBZ3V89LNEzKnog8i6mj301SJTc2BTGSgKitE3F9pJ/+5vgAAA==",
+    "height": 7368,
+    "aspectRatio": 0.1954,
+    "blurDataURL": "data:image/webp;base64,UklGRqABAABXRUJQVlA4IJQBAACwCgCdASoYAHsAPu1wrlKppiQipBgMkTAdiWUAz+AMfcNliVp5zqI//L8SkhJ26wWAjvuPISzB8yIWtY1pYptY3gMv5T+UKNjLdPUVDwlXx6684Mxrt1IPgF3BsKQAAP7nhrT8eG1OI+ZCKDN2/HgdPz2NmTOTQjABj+G6o+kH1wJMnQfRlW8GBwThW4A8ytZVq+S4dgNkgdZ+FxKswYJ5HkasT+cwiO35lyug2IUl4UDk6ZlBU6VC7eLF9k+egCXF2sjwiUWAb0x8/XgEjB/FqmaMdMnGqKPvaf67ECZor9P6FNiNYC5aLFGxj/MtNNUA6TA6YNuZ/Tlq35KkdI4Yb4wRoZn2LFfzcFoAiBuxmChACNojWsFSk6YwJCU4ZFKzSsyvc5cDmqAZ+2sja3rb8l/TaUSqSou8vTnHYXPC1+Txq+vdwLmpvhGWsmd8IghBJmyQ6GNf29hZYHATqn6sq1U2QemliiXq+B40vBbo55tKhdXekWOAI0pOFhO36IsKAhbIFd4e0iCqDybdklSmNnQAAA==",
     "blurFile": "/work/sites/mabelka-full-blur.webp",
     "renditions": [
       {
@@ -249,7 +249,7 @@
     "width": 2880,
     "height": 1800,
     "aspectRatio": 1.6,
-    "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYAA8APu1iqk2ppaQiMAgBMB2JQBOgA3E9q9TdWGoVWXtwAP6AJaGChlqTEC6E2cS7iDueHkatVZTs+5toB4xOwmk4O9AWBgS+V3iIS4AVxc2uodzwemI8g+XRes/dAUqr/4zQ+M6rYZNFAsL9nBv6WUPElvnDzpmM/HDB22DQM3Litzc53WAm4OAAAA==",
+    "blurDataURL": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoYAA8APu1kq04ppaQiMAgBMB2JQBOgA3E8uzWLTI3ZRRpaAP6AJaGChlqTECnpvQXuoKsmnEw8x41zQtGA6i12DrMJHKZdxWBgUDrhugwhvp8T+3mKBLUJnwwFpupLkHXUE4y8SBQDls6a6b+CcnMMZbFN4UCipXx5JPq9HO2sqHL1gynoXVywAAA=",
     "blurFile": "/work/sites/nomad-surf-desktop-blur.webp",
     "renditions": [
       {
@@ -269,7 +269,7 @@
     "width": 1440,
     "height": 7206,
     "aspectRatio": 0.1998,
-    "blurDataURL": "data:image/webp;base64,UklGRh4CAABXRUJQVlA4IBICAACQCwCdASoYAHgAPuVgpE2pJaMiMfjtsSAciWMAvJxzLkA3uA9JPMlmnzOeSRbLrRv75T6IkmhrT7RKvkJVjTu61D5dU0ipK826CS8yrO88kUQZPe+cmenNzQNQrbaoudIp1enOoAD+gCWhgoZaj1XSwtP/9sl9mD/6xYo7eB2OIuN3vht4YvXeTf9AhjvyCy9PxASeWc22slz4gSS/egzI8jW+4mKbMFmL9eu1hUnE9R2OBxaMsnFw3tcr0UqILAgZI+vj/GgrRPLKKm5GSyruL5KnrZvy2HWzkXB3lANybYPILH69jpzGObzQUge/z0F/oYWb6LNvRdwhh4OKyFkTt3JLbfsAI745fLBTd6VOf+T1eWvwnZhq2sSkOl4dagvFan3yD/ZDYY6YH9MZ1L52VePReqAK/p8+EpvywFAqMuUoQuSCGYVOTI/hXH72wN09JmlKJfUxGrz83GN5ldMZQKN5pKWdyD5RIk5eqwyE4I/D0S8uK6uCIGuzvSSEcxStyLj+by0EsiEfxVJWlR4dNP+7NvKezSZcUZTI1c+k2q4yLuhfNPNMESau38I/D22YbZ1m/Wz623F5PTzvWnM0qN+xB7NhbNeyFFUIAnZiugVkDJnzkwp2GUCscNYwexqeGYITfJYmWhQYxngXFcV5l3ZIxGj/sRVyIzZ6oxVJWFkWXx5GBb+4GFR592NbRGAgAA==",
+    "blurDataURL": "data:image/webp;base64,UklGRhoCAABXRUJQVlA4IA4CAAAwDACdASoYAHgAPuVipU2pJaOiMBn9+SAciWVn5FNXBbJH/zjfAzKIWg6za6zw0+bFRk/bcQVx+lJd4DqeTk/0WX+EBqzJeUCT/DvRVleeJ3VTJlPJP/ZRx4wM7DGWYmE3XI957f8TPtPAAP6A86my9daPfTbzPjiXwznGOzlN61fUXGaZpwVk0KHfRaXYzHmig4qKvcn9iSJ/e2F0Il3NNyknP/sbz/qXqFXz/wY52EWH6QcW8523UqVruPPpMLTyBHUoEPL/C3c+HJAwfT2M51bCfZDhgZYGNbsmjmoaskyUeK7jOB2OsjWfP18ekcwsp/VaLwcHFxJx0LhfXGG2DD9SAcwZvmvWXyf/q4bnzQWH1hq9lUInVEJJgvX50yOLWpdEI1MzJJpLYrbKUAejyDfSPGkvDqwgUXWR04U9kMUgJ1L2czWuLzSGl6KFy3avVx4nsAV/qgaX63Lm5ldMZQKuxp/WdyD5QVX2/8JZAEOYGNsKLy0zo59bbeJIoCLjd8yA4wRp7+T4+hvWPQ1iuXHfPrmExnU3o3MeZoClssOuFUPpl0WFwF/KgaX/TP40CTL5akfotNUlsxrh6Um/F3yJX7kd3ymFyUGGbxCXqNrzIRFHATQcoFY4axg9jU8MwMrTSRLSLOqFF/YIf4gG25QhLWpETm0KN5VVQlENtiULdcG9ma6PYDNqAAAA",
     "blurFile": "/work/sites/nomad-surf-full-blur.webp",
     "renditions": [
       {
@@ -309,7 +309,7 @@
     "width": 1440,
     "height": 3979,
     "aspectRatio": 0.3619,
-    "blurDataURL": "data:image/webp;base64,UklGRloBAABXRUJQVlA4IE4BAADQBwCdASoYAEIAPu1ur08ppySmqbqraTAdiWcA1FQLtZsmprEHAgYspGtzsNcwM/QcPkAsWmzN7vpWsbdP0Uf9mVT6ojtQAAD+GFZ/MaNLU9W/OWR/YSVm2Zh9zetSOiLpDqkO22GPGe9l0iDq5QYBTgO8wO2brv6wkjKmdPaHChPjD2L8uclV6NayY4mvfx3wcw6WYYGav+6l+JRlVokaGZ1FkxVhB49IvzS2CwIvExiJmla6Fii/H7vK8z5R7zWisrkFQjWLgHcRylon94U5MN8+0iocsukvOptys7Tnybp6+tMuckWx4X+zBelLE/KRuFTogSZkzvaInCabWesQTx4X498d0JLUPP+6fUPgxTBYHW2oe7mpB6+L3vWIU++7hwvBcFZxLW9tSgbAe+nNSYZDSemBys/+jcohIUcnpOoGVlnJCgmTdgGXUiAA",
+    "blurDataURL": "data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAAAQCACdASoYAEIAPu1srE6ppqQmKbqskTAdiWcA02QJXZ3mpqz2/kYspGtzsRUQU8NuBZKUdziVIuewJ+gzdLd9vjATcLo68JZAAP4YVn7fT24gVEEf0YFEg9M9BLZ15+v7zdTkG+UeDPTfpA0zL3H0ubYVnby+MuzqTmbfkJ0Y6Y1RpOD10YRc26hv/zywdv1I0S92ZQqLxsRn0fvyNeV+DFN5se0mgO0k+0ZLcMTdBUMURCdJRceR7UX7OVZZsJMBYAE8Sbze3mSWku9S4WOKR44gLTxjxIV7Knu3zOQXhSanOM1X52ZR8a7RKgk0C/qcpui4ysPPUK/KrV0mO+GdYh6B8WL86v6MVqyjQArmmRwwlssv/B9iBw+3qUkxCRKK5Yqp3k/OuVqZIzJ5dlI02t1YLqrzjGK5IZnpLwhOBs8B+KGCXbHQqpn0TD/8OxRmFSTnXYyQwgAA",
     "blurFile": "/work/sites/soley-outdoor-full-blur.webp",
     "renditions": [
       {
