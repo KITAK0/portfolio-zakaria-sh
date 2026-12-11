@@ -16,12 +16,10 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             <p className="label">{profile.shortRole[locale]}</p>
             <a
               href={`${home}#contact`}
-              className="hover:text-signal mt-5 inline-flex max-w-3xl items-start gap-4 font-serif text-[clamp(3rem,8vw,7rem)] leading-[0.9] tracking-[-0.03em] transition-colors"
+              className="text-muted hover:text-signal mt-5 inline-flex items-center gap-2 text-sm font-medium transition-colors"
             >
-              {locale === "fr"
-                ? "Parlons de votre prochain projet."
-                : "Let's talk about what comes next."}
-              <ArrowUpRight className="mt-3 size-8 shrink-0 md:size-12" aria-hidden="true" />
+              {locale === "fr" ? "Parlons de votre prochain projet." : "Let's talk about what comes next."}
+              <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
             </a>
           </div>
 

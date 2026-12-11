@@ -51,9 +51,9 @@ export const profile = {
     fr: "El Jadida, Maroc",
   },
   email: "sh.kzakaria98@gmail.com",
-  phone: "0613031413",
+  phone: "+212 613 031 413",
   phoneHref: "tel:+212613031413",
-  address: "79 Rue 1 Hay Erryad, El Jadida",
+  address: "El Jadida, Morocco",
   cvPath: "/Zakaria-Souhar-CV.pdf",
   cvUpdated: confirmed("2026"),
   availability: {
