@@ -38,7 +38,7 @@ describe("CreativeGallery", () => {
       expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getByRole("button", { name: /^SANLAM/ }));
+    fireEvent.click(screen.getByRole("button", { name: /^SANLAM 3$/ }));
 
     await waitFor(() => {
       expect(screen.getAllByTestId("creative-thumbnail")).toHaveLength(3);
