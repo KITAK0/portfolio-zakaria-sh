@@ -14,7 +14,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   const home = locale === "en" ? "/" : "/fr";
 
   return (
-    <header className="border-line bg-background/85 sticky top-0 z-40 border-b backdrop-blur-md">
+    <header className="border-line bg-background/90 sticky top-0 z-40 border-b backdrop-blur-xl">
       <div className="container-page flex h-16 items-center justify-between gap-4">
         <Link to={home} className="group flex items-baseline gap-2.5">
           <span className="font-serif text-2xl leading-none tracking-tight">ZS</span>
