@@ -38,10 +38,6 @@ export function Hero({ locale }: { locale: Locale }) {
         </div>
 
         <div className="relative mx-auto w-full max-w-md lg:mr-0">
-          <div
-            className="border-line absolute -inset-3 translate-x-3 translate-y-3 border"
-            aria-hidden="true"
-          />
           <figure className="border-line bg-surface relative overflow-hidden border">
             <CreativePicture
               slug={feature?.slug ?? bestCreativeSlug}
