@@ -32,7 +32,7 @@ export function SelectedWork({ locale }: { locale: Locale }) {
           const cardClass = "group block focus-visible:outline-offset-8";
           const content = (
             <>
-              <div className="border-line bg-raised overflow-hidden border">
+              <div className="border-line bg-raised overflow-hidden rounded-card border">
                 {!isSocial ? (
                   <div className="border-line bg-surface flex items-center gap-2 border-b px-3 py-2.5">
                     <span className="flex gap-1.5" aria-hidden="true">

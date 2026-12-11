@@ -122,7 +122,7 @@ function ContactForm({ locale }: { locale: Locale }) {
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="border-line bg-raised border p-6 md:p-8"
+      className="border-line bg-raised rounded-card border p-6 md:p-8"
     >
       <div className="grid gap-6 sm:grid-cols-2">
         <Field

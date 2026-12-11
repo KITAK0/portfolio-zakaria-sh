@@ -38,7 +38,7 @@ export function Hero({ locale }: { locale: Locale }) {
         </div>
 
         <div className="relative mx-auto w-full max-w-md lg:mr-0">
-          <figure className="border-line bg-surface relative overflow-hidden border">
+          <figure className="border-line bg-surface relative overflow-hidden rounded-card border">
             <CreativePicture
               slug={feature?.slug ?? bestCreativeSlug}
               alt={feature?.alt[locale] ?? ""}

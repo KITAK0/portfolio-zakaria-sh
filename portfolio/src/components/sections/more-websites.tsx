@@ -29,7 +29,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
                 onClick={() => setActive(website)}
                 className="group block text-left focus-visible:outline-offset-4"
               >
-                <div className="border-line overflow-hidden border">
+                <div className="border-line overflow-hidden rounded-card border">
                   <div className="relative aspect-[16/10] overflow-hidden bg-[#11120e]">
                     <SitePicture
                       slug={website.screens.desktop}
@@ -60,7 +60,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
                 href={siteUrl(website.domain)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group border-line hover:bg-surface flex aspect-[16/10] flex-col justify-between border p-4 transition-colors"
+                className="group border-line hover:bg-surface flex aspect-[16/10] flex-col justify-between rounded-card border p-4 transition-colors"
               >
                 <div>
                   <p className="text-sm font-medium tracking-tight">{website.domain}</p>
@@ -87,7 +87,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
         <Dialog.Portal>
           <Dialog.Overlay className="bg-ink/85 fixed inset-0 z-50 backdrop-blur-sm" />
           <Dialog.Content
-            className="bg-background fixed inset-x-0 top-0 bottom-0 z-50 flex flex-col outline-none md:inset-8 md:rounded-2xl md:border md:border-line"
+            className="bg-background fixed inset-x-0 top-0 bottom-0 z-50 flex flex-col outline-none md:inset-8 md:rounded-card md:border md:border-line"
             aria-describedby={undefined}
           >
             <div className="flex items-center justify-between gap-4 px-5 py-4 md:px-8">
@@ -112,7 +112,7 @@ export function MoreWebsites({ locale }: { locale: Locale }) {
 
             <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-4 md:px-8 md:pb-8">
               {active?.screens ? (
-                <figure className="border-line bg-raised mx-auto max-w-5xl rounded-2xl border p-2 shadow-sm md:p-3">
+                <figure className="border-line bg-raised mx-auto max-w-5xl rounded-card border p-2 shadow-sm md:p-3">
                   <div className="border-line overflow-hidden rounded-xl border">
                     <div className="border-line bg-surface flex items-center gap-2 border-b px-3 py-2.5">
                       <span className="flex gap-1.5" aria-hidden="true">

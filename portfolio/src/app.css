@@ -12,6 +12,7 @@
   --signal: #b83312;
   --signal-bright: #ff8a6b;
   --signal-ink: #fff8f3;
+  --radius: 1rem;
   color-scheme: light;
 }
 
@@ -40,6 +41,7 @@
   --color-signal: var(--signal);
   --color-signal-bright: var(--signal-bright);
   --color-signal-ink: var(--signal-ink);
+  --radius-card: var(--radius);
 }
 
 @layer base {

@@ -97,7 +97,7 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
         Back to home
       </a>
       {stack ? (
-        <pre className="border-line bg-surface mt-12 max-w-full overflow-auto rounded-lg border p-4 text-xs">
+        <pre className="border-line bg-surface mt-12 max-w-full overflow-auto rounded-card border p-4 text-xs">
           {stack}
         </pre>
       ) : null}

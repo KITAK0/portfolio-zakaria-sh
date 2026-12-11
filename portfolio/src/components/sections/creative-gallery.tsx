@@ -122,7 +122,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
             >
               <motion.div
                 layoutId={`creative-${creative.slug}`}
-                className="relative aspect-square overflow-hidden border border-line bg-[#11120e]"
+                className="relative aspect-square overflow-hidden rounded-card border border-line bg-[#11120e]"
               >
                 <CreativePicture
                   slug={creative.slug}

@@ -9,8 +9,8 @@ export function About({ locale }: { locale: Locale }) {
     <Section id="about" label={about.label[locale]} title={about.title[locale]}>
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:gap-16">
         <aside>
-          <div className="border-line bg-surface sticky top-24 border p-4 md:p-5">
-            <div className="bg-ink text-background border-line relative flex aspect-[4/5] flex-col justify-between overflow-hidden border p-5">
+          <div className="border-line bg-surface sticky top-24 rounded-card border p-4 md:p-5">
+            <div className="bg-ink text-background border-line relative flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-card border p-5">
               <span className="text-background/60 text-[0.6rem] font-semibold tracking-[0.18em] uppercase">
                 {profile.role[locale]}
               </span>

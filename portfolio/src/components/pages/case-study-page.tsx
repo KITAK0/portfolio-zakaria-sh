@@ -66,8 +66,8 @@ export function CaseStudyPage({ study, locale }: { study: CaseStudy; locale: Loc
 
         {study.screens ? (
           <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,0.45fr)] lg:items-start">
-            <figure className="border-line bg-raised rounded-2xl border p-2 shadow-sm md:p-3">
-              <div className="border-line overflow-hidden rounded-xl border">
+            <figure className="border-line bg-raised rounded-card border p-2 shadow-sm md:p-3">
+              <div className="border-line overflow-hidden rounded-card border">
                 <div className="border-line bg-surface flex items-center gap-2 border-b px-3 py-2.5">
                   <span className="flex gap-1.5" aria-hidden="true">
                     <span className="bg-line size-2 rounded-full" />
@@ -95,8 +95,8 @@ export function CaseStudyPage({ study, locale }: { study: CaseStudy; locale: Loc
             </figure>
 
             <figure className="mx-auto w-full max-w-[270px]">
-              <div className="border-line bg-raised rounded-[2rem] border p-1.5 shadow-sm">
-                <div className="border-line overflow-hidden rounded-[1.55rem] border">
+              <div className="border-line bg-raised rounded-card border p-1.5 shadow-sm">
+                <div className="border-line overflow-hidden rounded-card border">
                   <div className="max-h-[52vh] overflow-y-auto overscroll-contain">
                     <SitePicture
                       slug={study.screens.mobile}
@@ -113,8 +113,8 @@ export function CaseStudyPage({ study, locale }: { study: CaseStudy; locale: Loc
             </figure>
           </div>
         ) : study.coverCreativeSlug ? (
-          <figure className="border-line bg-raised mt-10 overflow-hidden rounded-2xl border p-2 md:p-3">
-            <div className="border-line overflow-hidden rounded-xl border">
+          <figure className="border-line bg-raised mt-10 overflow-hidden rounded-card border p-2 md:p-3">
+            <div className="border-line overflow-hidden rounded-card border">
               <CreativePicture
                 slug={study.coverCreativeSlug}
                 alt={study.coverAlt[locale]}
