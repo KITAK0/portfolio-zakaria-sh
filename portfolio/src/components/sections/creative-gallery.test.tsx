@@ -4,12 +4,12 @@ import { describe, expect, it } from "vitest";
 import { CreativeGallery } from "./creative-gallery";
 
 describe("CreativeGallery", () => {
-  it("renders every creative image and opens the lightbox", async () => {
+  it("renders the first page of creatives and opens the lightbox", async () => {
     render(<CreativeGallery locale="en" />);
 
     const thumbnails = screen.getAllByTestId("creative-thumbnail");
-    expect(thumbnails).toHaveLength(7);
-    expect(screen.getAllByRole("img")).toHaveLength(7);
+    expect(thumbnails).toHaveLength(9);
+    expect(screen.getAllByRole("img")).toHaveLength(9);
     expect(
       screen.getAllByRole("img").every((image) => (image as HTMLImageElement).alt.length > 20),
     ).toBe(true);
@@ -18,16 +18,16 @@ describe("CreativeGallery", () => {
 
     const dialog = await screen.findByRole("dialog");
     expect(dialog).toBeInTheDocument();
-    expect(screen.getByText("01 / 07")).toBeInTheDocument();
+    expect(screen.getByText("01 / 13")).toBeInTheDocument();
 
     fireEvent.keyDown(dialog, { key: "ArrowRight" });
-    expect(screen.getByText("02 / 07")).toBeInTheDocument();
+    expect(screen.getByText("02 / 13")).toBeInTheDocument();
 
     fireEvent.keyDown(dialog, { key: "ArrowLeft" });
-    expect(screen.getByText("01 / 07")).toBeInTheDocument();
+    expect(screen.getByText("01 / 13")).toBeInTheDocument();
   });
 
-  it("closes with Escape and filters by category", async () => {
+  it("closes with Escape and filters by client", async () => {
     render(<CreativeGallery locale="en" />);
 
     fireEvent.click(screen.getAllByTestId("creative-thumbnail")[0]!);
@@ -38,10 +38,10 @@ describe("CreativeGallery", () => {
       expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getByRole("button", { name: /^Europe/ }));
+    fireEvent.click(screen.getByRole("button", { name: /^SANLAM/ }));
 
     await waitFor(() => {
-      expect(screen.getAllByTestId("creative-thumbnail")).toHaveLength(2);
+      expect(screen.getAllByTestId("creative-thumbnail")).toHaveLength(3);
     });
   });
 });

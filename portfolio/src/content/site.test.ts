@@ -15,10 +15,20 @@ function expectLocalized(value: Localized) {
 }
 
 describe("content model", () => {
-  it("contains all seven MorHolidays creatives with unique slugs", () => {
-    expect(creatives).toHaveLength(7);
-    expect(new Set(creatives.map((creative) => creative.slug)).size).toBe(7);
-    expect(creatives.every((creative) => creative.client === "MorHolidays")).toBe(true);
+  it("contains the restored creative set with unique slugs", () => {
+    expect(creatives).toHaveLength(14);
+    expect(new Set(creatives.map((creative) => creative.slug)).size).toBe(14);
+    expect(creatives.filter((creative) => !creative.hidden)).toHaveLength(13);
+  });
+
+  it("covers every client filter and hides the watermarked creative", () => {
+    const visible = creatives.filter((creative) => !creative.hidden);
+    for (const client of ["morholidays", "sanlam", "noody", "other"] as const) {
+      expect(visible.some((creative) => creative.clientKey === client)).toBe(true);
+    }
+    expect(creatives.find((creative) => creative.slug === "morholidays-dubai-8-jours")?.hidden).toBe(
+      true,
+    );
   });
 
   it("has accurate alt text in both languages", () => {
@@ -26,6 +36,8 @@ describe("content model", () => {
       expectLocalized(creative.alt);
       expect(creative.alt.en).not.toMatch(/TODO/i);
       expect(creative.alt.fr).not.toMatch(/TODO/i);
+      expect(creative.alt.en).not.toMatch(/canva/i);
+      expect(creative.alt.fr).not.toMatch(/canva/i);
     }
   });
 

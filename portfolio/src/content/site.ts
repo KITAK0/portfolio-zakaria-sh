@@ -329,27 +329,29 @@ export const campaigns: Campaign[] = [
   },
 ];
 
-export type CreativeCategory = "europe" | "south-america" | "middle-east";
+export type CreativeClient = "morholidays" | "sanlam" | "noody" | "other";
 
-export const creativeCategories: ReadonlyArray<{
-  readonly id: CreativeCategory | "all";
+export const creativeClients: ReadonlyArray<{
+  readonly id: CreativeClient | "all";
   readonly label: Localized;
 }> = [
   { id: "all", label: { en: "All", fr: "Toutes" } },
-  { id: "europe", label: { en: "Europe", fr: "Europe" } },
-  { id: "south-america", label: { en: "South America", fr: "Amérique du Sud" } },
-  { id: "middle-east", label: { en: "Middle East", fr: "Moyen-Orient" } },
+  { id: "morholidays", label: { en: "MorHolidays", fr: "MorHolidays" } },
+  { id: "sanlam", label: { en: "SANLAM", fr: "SANLAM" } },
+  { id: "noody", label: { en: "NOODY", fr: "NOODY" } },
+  { id: "other", label: { en: "Other", fr: "Autres" } },
 ];
 
 export type Creative = {
   readonly slug: string;
   readonly client: string;
+  readonly clientKey: CreativeClient;
   readonly title: Localized;
-  readonly category: CreativeCategory;
   readonly platform: Claim<Localized>;
   readonly year: Claim<string>;
   readonly role: Claim<Localized>;
   readonly alt: Localized;
+  readonly hidden?: boolean;
 };
 
 const creativePlatform = pending<Localized>("Confirm the platform(s) for this creative");
@@ -358,39 +360,13 @@ const creativeRole = pending<Localized>("Confirm your role on this creative");
 
 export const creatives: Creative[] = [
   {
-    slug: "morholidays-espagne-barcelone-4-jours",
-    client: "MorHolidays",
-    title: { en: "Barcelona — 4 days", fr: "Barcelone — 4 jours" },
-    category: "europe",
-    platform: creativePlatform,
-    year: creativeYear,
-    role: creativeRole,
-    alt: {
-      en: "MorHolidays social media ad for a 4-day Barcelona trip, showing Barcelona beach, the W hotel and a palm tree, with dates, price and included services.",
-      fr: "Publicité sociale MorHolidays pour un séjour de 4 jours à Barcelone, montrant la plage, l'hôtel W et un palmier, avec les dates, le prix et les services inclus.",
-    },
-  },
-  {
-    slug: "morholidays-espagne-malaga-4-jours",
-    client: "MorHolidays",
-    title: { en: "Málaga — 4 days", fr: "Málaga — 4 jours" },
-    category: "europe",
-    platform: creativePlatform,
-    year: creativeYear,
-    role: creativeRole,
-    alt: {
-      en: "MorHolidays social media ad for a 4-day Málaga trip, showing an aerial view of Málaga port and the city, with dates, price and included services.",
-      fr: "Publicité sociale MorHolidays pour un séjour de 4 jours à Málaga, montrant une vue aérienne du port et de la ville, avec les dates, le prix et les services inclus.",
-    },
-  },
-  {
     slug: "morholidays-bresil-rio-sao-paulo-12-jours",
     client: "MorHolidays",
+    clientKey: "morholidays",
     title: {
       en: "Rio de Janeiro & São Paulo — 12 days",
       fr: "Rio de Janeiro et São Paulo — 12 jours",
     },
-    category: "south-america",
     platform: creativePlatform,
     year: creativeYear,
     role: creativeRole,
@@ -400,10 +376,23 @@ export const creatives: Creative[] = [
     },
   },
   {
+    slug: "morholidays-espagne-barcelone-4-jours",
+    client: "MorHolidays",
+    clientKey: "morholidays",
+    title: { en: "Barcelona — 4 days", fr: "Barcelone — 4 jours" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "MorHolidays social media ad for a 4-day Barcelona trip, showing Barcelona beach, the W hotel and a palm tree, with dates, price and included services.",
+      fr: "Publicité sociale MorHolidays pour un séjour de 4 jours à Barcelone, montrant la plage, l'hôtel W et un palmier, avec les dates, le prix et les services inclus.",
+    },
+  },
+  {
     slug: "morholidays-bresil-carnaval-11-jours",
     client: "MorHolidays",
+    clientKey: "morholidays",
     title: { en: "Brazil Carnival — 11 days", fr: "Carnaval du Brésil — 11 jours" },
-    category: "south-america",
     platform: creativePlatform,
     year: creativeYear,
     role: creativeRole,
@@ -415,8 +404,8 @@ export const creatives: Creative[] = [
   {
     slug: "morholidays-bresil-sao-paulo-11-jours",
     client: "MorHolidays",
+    clientKey: "morholidays",
     title: { en: "São Paulo — 11 days", fr: "São Paulo — 11 jours" },
-    category: "south-america",
     platform: creativePlatform,
     year: creativeYear,
     role: creativeRole,
@@ -426,10 +415,101 @@ export const creatives: Creative[] = [
     },
   },
   {
+    slug: "morholidays-espagne-malaga-4-jours",
+    client: "MorHolidays",
+    clientKey: "morholidays",
+    title: { en: "Málaga — 4 days", fr: "Málaga — 4 jours" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "MorHolidays social media ad for a 4-day Málaga trip, showing an aerial view of Málaga port and the city, with dates, price and included services.",
+      fr: "Publicité sociale MorHolidays pour un séjour de 4 jours à Málaga, montrant une vue aérienne du port et de la ville, avec les dates, le prix et les services inclus.",
+    },
+  },
+  {
+    slug: "sanlam-maroc-famille",
+    client: "SANLAM Maroc",
+    clientKey: "sanlam",
+    title: { en: "Family insurance", fr: "Assurance famille" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "SANLAM Maroc social campaign visual for family insurance, showing a family seated together in front of a house illustration.",
+      fr: "Visuel de campagne sociale SANLAM Maroc pour l'assurance famille, montrant une famille assise devant une illustration de maison.",
+    },
+  },
+  {
+    slug: "noody-spicy-ramen",
+    client: "NOODY Maroc",
+    clientKey: "noody",
+    title: { en: "Spicy ramen challenge", fr: "Défi ramen épicé" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "NOODY Maroc social visual for a spicy ramen challenge, showing a hand holding a ramen cup amid red chili flames.",
+      fr: "Visuel social NOODY Maroc pour un défi ramen épicé, montrant une main tenant un pot de ramen au milieu de flammes de piment rouge.",
+    },
+  },
+  {
+    slug: "mobilier-moderne",
+    client: "Furniture",
+    clientKey: "other",
+    title: { en: "Modern furniture promo", fr: "Promo mobilier moderne" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "Promotional visual for a modern yellow armchair with a 50% discount.",
+      fr: "Visuel promotionnel pour un fauteuil jaune moderne avec une remise de 50 %.",
+    },
+  },
+  {
+    slug: "sanlam-app-sante",
+    client: "SANLAM Maroc",
+    clientKey: "sanlam",
+    title: { en: "Health app", fr: "Application santé" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "SANLAM Maroc social visual promoting the SANLAM health app, showing a man presenting a phone interface.",
+      fr: "Visuel social SANLAM Maroc pour l'application santé SANLAM, montrant un homme présentant une interface mobile.",
+    },
+  },
+  {
+    slug: "sanlam-assurance-auto",
+    client: "SANLAM Maroc",
+    clientKey: "sanlam",
+    title: { en: "Auto insurance", fr: "Assurance auto" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "SANLAM Maroc social visual for auto insurance, showing a smiling driver at the wheel.",
+      fr: "Visuel social SANLAM Maroc pour l'assurance auto, montrant un conducteur souriant au volant.",
+    },
+  },
+  {
+    slug: "noody-saveurs",
+    client: "NOODY Maroc",
+    clientKey: "noody",
+    title: { en: "Which flavour?", fr: "Quelle saveur ?" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    alt: {
+      en: "NOODY Maroc social visual showing three ramen cup flavours with a which-flavour question.",
+      fr: "Visuel social NOODY Maroc montrant trois saveurs de ramen avec une question sur la saveur préférée.",
+    },
+  },
+  {
     slug: "morholidays-bresil-carnaval-nuit-11-jours",
     client: "MorHolidays",
+    clientKey: "morholidays",
     title: { en: "Carnival by night — 11 days", fr: "Carnaval de nuit — 11 jours" },
-    category: "south-america",
     platform: creativePlatform,
     year: creativeYear,
     role: creativeRole,
@@ -439,13 +519,27 @@ export const creatives: Creative[] = [
     },
   },
   {
-    slug: "morholidays-dubai-8-jours",
+    slug: "morholidays-dubai-bangkok-phuket-13-jours",
     client: "MorHolidays",
-    title: { en: "Dubai — 8 days", fr: "Dubaï — 8 jours" },
-    category: "middle-east",
+    clientKey: "morholidays",
+    title: { en: "Dubai, Bangkok & Phuket — 13 days", fr: "Dubaï, Bangkok et Phuket — 13 jours" },
     platform: creativePlatform,
     year: creativeYear,
     role: creativeRole,
+    alt: {
+      en: "MorHolidays social media ad for a 13-day Dubai, Bangkok and Phuket trip, showing a beach, a boat and the Burj Al Arab, with price and included services.",
+      fr: "Publicité sociale MorHolidays pour un séjour de 13 jours à Dubaï, Bangkok et Phuket, montrant une plage, un bateau et le Burj Al Arab, avec le prix et les services inclus.",
+    },
+  },
+  {
+    slug: "morholidays-dubai-8-jours",
+    client: "MorHolidays",
+    clientKey: "morholidays",
+    title: { en: "Dubai — 8 days", fr: "Dubaï — 8 jours" },
+    platform: creativePlatform,
+    year: creativeYear,
+    role: creativeRole,
+    hidden: true,
     alt: {
       en: "MorHolidays social media ad for an 8-day Dubai trip, showing the Dubai skyline at night with Burj Khalifa, Burj Al Arab and a desert illustration.",
       fr: "Publicité sociale MorHolidays pour un séjour de 8 jours à Dubaï, montrant la skyline nocturne avec Burj Khalifa, Burj Al Arab et une illustration de désert.",

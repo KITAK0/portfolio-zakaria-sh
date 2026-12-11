@@ -31,6 +31,7 @@ type GeneratedPictureProps = {
   pictureClassName?: string;
   priority?: boolean;
   fill?: boolean;
+  fit?: "cover" | "contain";
 };
 
 export function GeneratedPicture({
@@ -41,6 +42,7 @@ export function GeneratedPicture({
   pictureClassName,
   priority = false,
   fill = false,
+  fit = "cover",
 }: GeneratedPictureProps) {
   if (!asset) {
     return (
@@ -78,7 +80,8 @@ export function GeneratedPicture({
         fetchPriority={priority ? "high" : "auto"}
         decoding="async"
         className={cn(
-          "bg-surface text-transparent object-cover select-none",
+          "text-transparent select-none",
+          fit === "contain" ? "bg-[#11120e] object-contain" : "bg-surface object-cover",
           fill ? "h-full w-full" : "h-auto w-full",
           className,
         )}

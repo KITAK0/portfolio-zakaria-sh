@@ -2,10 +2,13 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 test.describe("home page", () => {
-  test("renders all seven creatives", async ({ page }) => {
+  test("renders the first nine creatives and reveals the full set", async ({ page }) => {
     await page.goto("/");
     const thumbnails = page.getByTestId("creative-thumbnail");
-    await expect(thumbnails).toHaveCount(7);
+    await expect(thumbnails).toHaveCount(9);
+    await page.getByRole("button", { name: /Show all \(13\)/ }).click();
+    await expect(thumbnails).toHaveCount(13);
+    await expect(page.getByText("Dubai — 8 days")).toHaveCount(0);
   });
 
   test("opens, navigates and closes the lightbox with the keyboard", async ({ page }) => {
@@ -16,13 +19,13 @@ test.describe("home page", () => {
 
     const dialog = page.getByRole("dialog");
     await expect(dialog).toBeVisible();
-    await expect(dialog).toContainText("01 / 07");
+    await expect(dialog).toContainText("01 / 13");
 
     await page.keyboard.press("ArrowRight");
-    await expect(dialog).toContainText("02 / 07");
+    await expect(dialog).toContainText("02 / 13");
 
     await page.keyboard.press("ArrowLeft");
-    await expect(dialog).toContainText("01 / 07");
+    await expect(dialog).toContainText("01 / 13");
 
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();

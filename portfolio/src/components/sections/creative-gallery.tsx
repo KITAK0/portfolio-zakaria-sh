@@ -3,35 +3,44 @@ import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useMemo, useRef, useState } from "react";
 
-import { creativeCategories, creatives, type CreativeCategory } from "~/content/site";
+import { creativeClients, creatives, type CreativeClient } from "~/content/site";
 import type { Locale } from "~/content/site";
 import { CreativePicture } from "~/components/ui/creative-picture";
 import { Section } from "~/components/ui/section";
 import { cn } from "~/lib/cn";
 
-type Filter = CreativeCategory | "all";
+type Filter = CreativeClient | "all";
 
-function categoryLabel(category: CreativeCategory, locale: Locale) {
-  return creativeCategories.find((item) => item.id === category)?.label[locale] ?? category;
-}
+const INITIAL_COUNT = 9;
 
 export function CreativeGallery({ locale }: { locale: Locale }) {
   const [filter, setFilter] = useState<Filter>("all");
+  const [showAll, setShowAll] = useState(false);
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const reduceMotion = useReducedMotion();
   const touchStartX = useRef<number | null>(null);
 
+  const visibleCreatives = useMemo(() => creatives.filter((creative) => !creative.hidden), []);
+
   const filtered = useMemo(
     () =>
-      filter === "all" ? creatives : creatives.filter((creative) => creative.category === filter),
-    [filter],
+      filter === "all"
+        ? visibleCreatives
+        : visibleCreatives.filter((creative) => creative.clientKey === filter),
+    [filter, visibleCreatives],
   );
 
+  const displayed = showAll ? filtered : filtered.slice(0, INITIAL_COUNT);
   const active = activeIndex === null ? null : (filtered[activeIndex] ?? null);
 
   function changeFilter(next: Filter) {
     setFilter(next);
+    setShowAll(false);
     setActiveIndex(null);
+  }
+
+  function openCreative(slug: string) {
+    setActiveIndex(filtered.findIndex((creative) => creative.slug === slug));
   }
 
   function go(delta: number) {
@@ -62,20 +71,21 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
       <div
         className="mb-8 flex flex-wrap gap-2"
         role="group"
-        aria-label={locale === "fr" ? "Filtrer par catégorie" : "Filter by category"}
+        aria-label={locale === "fr" ? "Filtrer par client" : "Filter by client"}
       >
-        {creativeCategories.map((category) => {
-          const selected = filter === category.id;
+        {creativeClients.map((client) => {
           const count =
-            category.id === "all"
-              ? creatives.length
-              : creatives.filter((creative) => creative.category === category.id).length;
+            client.id === "all"
+              ? visibleCreatives.length
+              : visibleCreatives.filter((creative) => creative.clientKey === client.id).length;
+          if (count === 0) return null;
+          const selected = filter === client.id;
           return (
             <button
-              key={category.id}
+              key={client.id}
               type="button"
               aria-pressed={selected}
-              onClick={() => changeFilter(category.id)}
+              onClick={() => changeFilter(client.id)}
               className={cn(
                 "inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-[0.68rem] font-semibold tracking-[0.14em] uppercase transition-colors",
                 selected
@@ -83,7 +93,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
                   : "border-line text-muted hover:border-ink hover:text-ink bg-transparent",
               )}
             >
-              {category.label[locale]}
+              {client.label[locale]}
               <span
                 className={cn("text-[0.6rem]", selected ? "text-background/60" : "text-muted/70")}
               >
@@ -94,9 +104,9 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
         })}
       </div>
 
-      <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 xl:columns-4">
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
         <AnimatePresence initial={false}>
-          {filtered.map((creative, index) => (
+          {displayed.map((creative) => (
             <motion.button
               key={creative.slug}
               type="button"
@@ -105,28 +115,34 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, scale: reduceMotion ? 1 : 0.97 }}
               transition={{ duration: reduceMotion ? 0 : 0.28 }}
-              onClick={() => setActiveIndex(index)}
+              onClick={() => openCreative(creative.slug)}
               data-testid="creative-thumbnail"
               aria-haspopup="dialog"
               aria-label={`${locale === "fr" ? "Ouvrir" : "Open"} ${creative.title[locale]}`}
-              className="group border-line bg-raised mb-4 block w-full break-inside-avoid overflow-hidden border text-left"
+              className="group block text-left focus-visible:outline-offset-4"
             >
               <motion.div
                 layoutId={`creative-${creative.slug}`}
-                className="relative aspect-square overflow-hidden"
+                className="relative aspect-square overflow-hidden border border-line bg-[#11120e]"
               >
                 <CreativePicture
                   slug={creative.slug}
                   alt={creative.alt[locale]}
-                  sizes="(min-width: 1280px) 23vw, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 92vw"
+                  sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 46vw"
                   fill
-                  className="motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]"
+                  fit="contain"
+                  className="motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.02]"
                 />
               </motion.div>
-              <div className="flex items-center justify-between gap-3 px-3 py-3">
-                <p className="text-sm leading-tight font-medium">{creative.title[locale]}</p>
+              <div className="mt-3 flex items-start justify-between gap-3">
+                <div>
+                  <p className="text-muted text-[0.6rem] font-semibold tracking-[0.14em] uppercase">
+                    {creative.client}
+                  </p>
+                  <p className="mt-1 text-sm leading-tight font-medium">{creative.title[locale]}</p>
+                </div>
                 <ArrowRight
-                  className="text-muted size-4 shrink-0 transition-transform motion-safe:group-hover:translate-x-1"
+                  className="text-muted mt-0.5 size-4 shrink-0 transition-transform motion-safe:group-hover:translate-x-1"
                   aria-hidden="true"
                 />
               </div>
@@ -134,6 +150,19 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
           ))}
         </AnimatePresence>
       </div>
+
+      {!showAll && filtered.length > INITIAL_COUNT ? (
+        <div className="mt-10 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setShowAll(true)}
+            className="btn btn-secondary"
+          >
+            {locale === "fr" ? "Tout afficher" : "Show all"} ({filtered.length})
+            <ArrowRight className="size-3.5" aria-hidden="true" />
+          </button>
+        </div>
+      ) : null}
 
       <Dialog.Root
         open={active !== null}
@@ -165,7 +194,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
 
             <div className="text-background flex items-center justify-between gap-4 px-4 py-4 md:px-8">
               <p className="text-background/70 text-[0.65rem] font-semibold tracking-[0.16em] uppercase">
-                {active ? `${active.client} · ${categoryLabel(active.category, locale)}` : ""}
+                {active ? active.client : ""}
               </p>
               <div className="flex items-center gap-2">
                 <span className="text-background/70 text-[0.65rem] font-semibold tracking-[0.16em] uppercase">
@@ -201,7 +230,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
                     key={active.slug}
                     layoutId={`creative-${active.slug}`}
                     transition={{ duration: reduceMotion ? 0 : 0.38, ease: [0.22, 1, 0.36, 1] }}
-                    className="border-background/15 bg-surface max-w-full overflow-hidden border"
+                    className="border-background/15 max-w-full overflow-hidden border bg-[#11120e]"
                     style={{ width: "min(100%, calc(100dvh - 11rem))", aspectRatio: "1 / 1" }}
                   >
                     <CreativePicture
@@ -209,6 +238,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
                       alt={active.alt[locale]}
                       sizes="(min-width: 1024px) 78vw, 88vw"
                       fill
+                      fit="contain"
                       priority
                       pictureClassName="block h-full w-full"
                     />
@@ -230,11 +260,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
               <p className="font-serif text-2xl leading-tight tracking-tight md:text-3xl">
                 {active?.title[locale]}
               </p>
-              {active ? (
-                <p className="text-background/60 mt-1 text-xs">
-                  {active.client} · {categoryLabel(active.category, locale)}
-                </p>
-              ) : null}
+              {active ? <p className="text-background/60 mt-1 text-xs">{active.client}</p> : null}
             </div>
           </Dialog.Content>
         </Dialog.Portal>
@@ -242,4 +268,3 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
     </Section>
   );
 }
-
