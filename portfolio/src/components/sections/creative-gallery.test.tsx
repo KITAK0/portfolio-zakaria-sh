@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { CreativeGallery } from "./creative-gallery";
@@ -38,7 +38,8 @@ describe("CreativeGallery", () => {
       expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getByRole("button", { name: /^SANLAM 3$/ }));
+    const filters = screen.getByRole("group", { name: /filter by client/i });
+    fireEvent.click(within(filters).getByRole("button", { name: /^SANLAM/ }));
 
     await waitFor(() => {
       expect(screen.getAllByTestId("creative-thumbnail")).toHaveLength(3);
