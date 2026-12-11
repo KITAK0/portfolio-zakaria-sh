@@ -1,0 +1,167 @@
+{
+  "chez-massimo-desktop": {
+    "slug": "chez-massimo-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JZQCdACHcgSzDc+5R2hv5AAD+6TlYb+yYFE8Jjz7hKlILRE43xN9u+eviKgImNA59oR3k2T103TNrBAIco9lg+DEDdToSCn0b3p0likvSHlII1IQVWD//DvxG/bK1W5CQ/tw+2JMXElpHLO4AAA==",
+    "blurFile": "/work/sites/chez-massimo-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/chez-massimo-desktop-640.avif",
+        "webp": "/work/sites/chez-massimo-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/chez-massimo-desktop-1280.avif",
+        "webp": "/work/sites/chez-massimo-desktop-1280.webp"
+      }
+    ]
+  },
+  "chez-massimo-full": {
+    "slug": "chez-massimo-full",
+    "width": 1440,
+    "height": 4935,
+    "aspectRatio": 0.2918,
+    "blurDataURL": "data:image/webp;base64,UklGRuYBAABXRUJQVlA4INoBAADwCgCdASoYAFIAPu1eqU2ppKQiMrScyTAdiWMAyrh81lHPaSha4VkfgD3A4JNgy92efIufj/TILJPcLz0Y9vY2i7B+p/wbv+Wm7oESUSK+hzm50+shChtqsm6J5mvlZHAA/vaIiSkt1r5gbJX/qlv92oriba2iZPDyEfP+fAmq5+0faTfsIOFESYems3Q2tcjBLgTx8+UMUpEi34W7F52jxiXg05qvL2o8pXRvnMQo/iPZ4gssFGQ3rltXO7F2N61ftbNwWxQu+05StmUP0/7duhl8n7QaR0ZdpfPrUZLbbc11cHH/enJ7TZsc0x0P33RjYWu3a3Jf6UcxkBxQiGgSJ3F03UtZKuiXjIM5VR5M4y1ysgoHBm0nC+UkwYmq3iM4+T0S7VEvr2MHzOnzqvuakJsuTBVPvZeAfrV50MDSSRn7BkO6h2MzPqX7qPsLOjkbdVQWXeQ9sL3ThugtiBA006u0ORQBpBVBaKtgGmB6nXn4JqkT/Tinft06RleyJSCA9PUKfDNahjsqwUWo7r2Nz7zaQ6ECr1vO7YDBr4ey84QpA/guGuPkrPwNvxBZjBkN+fR8EK0wuw2/DCcALE5G2a1gNV3M11Ljd8mHBjJd5AF4MlyV3nJYAAA=",
+    "blurFile": "/work/sites/chez-massimo-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/chez-massimo-full-640.avif",
+        "webp": "/work/sites/chez-massimo-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/chez-massimo-full-1280.avif",
+        "webp": "/work/sites/chez-massimo-full-1280.webp"
+      }
+    ]
+  },
+  "chez-massimo-mobile": {
+    "slug": "chez-massimo-mobile",
+    "width": 780,
+    "height": 1688,
+    "aspectRatio": 0.4621,
+    "blurDataURL": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAABwBwCdASoYADQAPu1qrE+ppiQiKAwBMB2JZwDM3iAGwhSIhgTthmtfOgaz22JvXOC8FbkPcd/Swyk2ySr+020ekSavgAD+8qEOdWlY1Na/TGpA8I7/W8TZnqA4eiGF6yvI5uJnisnu6W1Ttkal9rgJsR3weW6fo1ZkPaLa9ELIS2hFZudP2+ReR+M1wsZgmeLKymeX4KrmxtMQHypUlFEv86mVannrx0htFI1DzL7QlrLufCvLDmNoOm1QV+aAmJcGHiXgziW4KL3lQd3Yb19VpFRLF0pL2VSXFb7UWkmKj/M7TnzGLLYOXQi5MBH/lL1LkNVa+wG/n+NXOiJmVfTa7FA5hI8kbAAAAA==",
+    "blurFile": "/work/sites/chez-massimo-mobile-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/chez-massimo-mobile-640.avif",
+        "webp": "/work/sites/chez-massimo-mobile-640.webp"
+      }
+    ]
+  },
+  "italset-desktop": {
+    "slug": "italset-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoYAA8APu1iqk2ppaQiMAgBMB2JQBajUABpoLwpBynxz/UcowAA99Na/7tCr28SHgdM4w+6weB0ifGRrTSsZW8NuhAOHQfP/16HzXREB0PfLS4MBJdgGqTybkdBK6AylRSE2RaOUz7CQMSz5lTxHEAj5AJgrdAA",
+    "blurFile": "/work/sites/italset-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/italset-desktop-640.avif",
+        "webp": "/work/sites/italset-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/italset-desktop-1280.avif",
+        "webp": "/work/sites/italset-desktop-1280.webp"
+      }
+    ]
+  },
+  "italset-full": {
+    "slug": "italset-full",
+    "width": 1440,
+    "height": 10826,
+    "aspectRatio": 0.133,
+    "blurDataURL": "data:image/webp;base64,UklGRtIDAABXRUJQVlA4IMYDAACQEgCdASoYALQAPu1kqlCppSOirVGtsTAdiWMAz2rA2KQz15Uz6nzvhhpemlBX908Kl1GbvHFtACr/7RQBqKVcnXE3IVVR5J5AdMNEYqXrXbuID3IrzXlI0WCTVM4nKO4ACl+T6dRWHg0/413KYQbgsjuNlZV6zWYHX3fYK51HI02PqGVaMH/EWxo2b1NOg6JG3HYkFtPA9jRQV2MwAPfeVZdtkxXritx1AITMbGGOuzaPIu+ccm5baD4Td/9/WF2mlkOOgfRALqVfoxlsch1KmcYCNSqwxsGchhUuhG/I+QGoL3R2eEVGF2+yb2IDOYKldqwoPbkKJG0mHwiD9d5oORkzgjdOU9H8Vke7P+uceaB2vAyMKRTgES4r7H+d8RjSFSiewZotlhXWZ69tettvxdY0Ei6cSNxu/T75IqIfBOrKguw/2BaYTYALodwX6xecnXGOT6PHidKdsuMAF+HxDnIUYrvKWm6au2upwUUVFga9qwF8N1ji02nT6kQnKfaO8S9Tbs4Zzg1O/9ALcikg9sWmrO50g0zNJWqgZTz1vOk5D8seEB1l0hLFTzHJ6X/YaignA75u8Jy+MKCKtmM9lbW5/bP6B4os+wisEiZVQqPMyz7dAGCTxTtiX044Akw6r1yi/U2ax3z3h98Bkit+1/JHLmdWd7dWFrQJA3TZAVOHRG5LHEIBycfYAlcAXn4PqqsJJ94jiB5PxaB1zIuFSg/Zs7B1hU56c4E0p73ge3vTCmszf911L+8fh8ySMWveO79LCtZNg00FhAlTecRu+DHU1H+1HUPRc9HLva76/awMTF34TZL+VMa/ntjH2mBUz1aSFOw5zWHiFE2gNwqpQYgdQrCbyXyIPpsN11FPE2k8tCRc1KVvjJUw7a6i5ex051+U5L/NmjSq9tGeRsy1agX8LC+oSsTS0lVTiCT/6LWo9Uqq4YOQ8L5y5VzRK819qsPvuKt8KovsAtGNqbB2kM7pP7cwm1QYyrey7sKE2uJ8JEsCkjeb7Vy7/XFaGx1OJLctjJEHxvXWszB4IBIvAuYzCzdi7UPsy0HAvp0+GEGU89rp84gV1wCx9G05Pd9coIMoE0xymQQWwWRa6yP+xDvbycxPhRwmBezzrFylfauKa1/1TUBjNKTShE289Xol5dUvMWEDC+kzAnjP3e09CgxTUikFaTs1qfYDnzRTH/6Jq4dKKcB79mxyIeerjkj/ATKfrHx/dtuMCbFbu2VHRuXpIjNdpxglygzmJW8+/RuNLa3LeCVBI7pbe1CIo9UYzJqAAAA=",
+    "blurFile": "/work/sites/italset-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/italset-full-640.avif",
+        "webp": "/work/sites/italset-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/italset-full-1280.avif",
+        "webp": "/work/sites/italset-full-1280.webp"
+      }
+    ]
+  },
+  "italset-mobile": {
+    "slug": "italset-mobile",
+    "width": 780,
+    "height": 1688,
+    "aspectRatio": 0.4621,
+    "blurDataURL": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBgCdASoYADQAPu1iqU6ppSOiLBqsyTAdiWMAzNAPSunEOTFrKIiZ9PR6As9XzotcTYBpBegBBcMSQcAA/vBKIw1bMxBWluqYbmPHVtMas39hr2uJtmSMwsfND1SYKvqcD8NdgQD9JfsH8uaXtEDwVTKtb/YPNXRktMRkTSzsu4j6X1y5yMShUYzl/m3Ae30qWJ8f97/DYrM4b22kgGYrgrA0hNYo2xgcz1c3RBSgPoBCq9WSYiKCFXdiD0+5kNneHs1n8v+tsHf1I04plRIid7AAAA==",
+    "blurFile": "/work/sites/italset-mobile-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/italset-mobile-640.avif",
+        "webp": "/work/sites/italset-mobile-640.webp"
+      }
+    ]
+  },
+  "kh-global-tax-advisory-desktop": {
+    "slug": "kh-global-tax-advisory-desktop",
+    "width": 2880,
+    "height": 1800,
+    "aspectRatio": 1.6,
+    "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoYAA8APu1kqk4ppaQiMAgBMB2JQBdgNO/PA50ugmJFrpe5hwAA/sYHkocWTheAbyX9jJhp+cwzFugSswih8bHcnkWCuBnjtwCaiSKoLL+3Dg/lfSNQWbnlrbuoBXtnd5f8vN6bZbp8Rn5JdQB84zn+F2S+TvoDvYZxaZ9gxIcVJlV1A9MQCQk7LyT9xJAA",
+    "blurFile": "/work/sites/kh-global-tax-advisory-desktop-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/kh-global-tax-advisory-desktop-640.avif",
+        "webp": "/work/sites/kh-global-tax-advisory-desktop-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/kh-global-tax-advisory-desktop-1280.avif",
+        "webp": "/work/sites/kh-global-tax-advisory-desktop-1280.webp"
+      }
+    ]
+  },
+  "kh-global-tax-advisory-full": {
+    "slug": "kh-global-tax-advisory-full",
+    "width": 1440,
+    "height": 4075,
+    "aspectRatio": 0.3534,
+    "blurDataURL": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAAAQCACdASoYAEQAPu1kpU2ppaMiMBmcyTAdiWUAyFwUVzOwBfQJSzE8vLt5oYIuATXADI0ZcX6v8wb1V179fpd2XEhpffahBpvAAP7GB5KJvrOUs9oasWsEmoAXJA2sdsb86Oi2vocj4YHY40e1d8/qZnjFRc0T3Ngar0eex5IDilqE2by5nAsykNk75GGFFxgXO0ummkm3bJyLU2Kt1p1rN8dAJYoBTYawbow8s+jC7MyzCIJ2ImOTvmmOCdYYV4heFrxIn3AA2RskroLjUlEP0xGOYitsndqkJ8hUMzWclKmzpz9/xMoiX6BOkCwBe3q/dNs3lProiEB+q370IOb8izcB1EPLAHqtniRzPgWcowpGy062g+tdI3JgCeZ2XEQcOLeBVhN4AA==",
+    "blurFile": "/work/sites/kh-global-tax-advisory-full-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/kh-global-tax-advisory-full-640.avif",
+        "webp": "/work/sites/kh-global-tax-advisory-full-640.webp"
+      },
+      {
+        "width": 1280,
+        "avif": "/work/sites/kh-global-tax-advisory-full-1280.avif",
+        "webp": "/work/sites/kh-global-tax-advisory-full-1280.webp"
+      }
+    ]
+  },
+  "kh-global-tax-advisory-mobile": {
+    "slug": "kh-global-tax-advisory-mobile",
+    "width": 780,
+    "height": 1688,
+    "aspectRatio": 0.4621,
+    "blurDataURL": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAABQBwCdASoYADQAPu1oqE+ppiOiMBQKATAdiUAZVrurcCcdHOPUAY5mjyO3OCN6dCiMsEdiZei0BDS/y7LBOLvHE1TAAP7qyjjWfW+GoVQJaFJVWd+m4aHA/HF1wp4OL6eQyLnc4aoL8qzK7/RLKKWrEIjnurjqjFafjenIvZheMifgJKZ8+cvwJ+aUucttq6C5zMKS6NxHzyHF6kkfXgfztZXy2y36KddhQJks01QAVym/a1gN1GDwbfbYVGoHd3vbeJk/wPGy7BrumzFEnn/YeieHUBLf11YhOIm5Etg9iOohHN4ZjKlPzq81ujY0MKva36gTJGTDG39shNeEegjzntOMyUfV4n6U/PTyaNDbanS+wuD7xiYhObTU34dnDVT/i6xBLOwIP8umeVkx5d9ZY8cRWLU653d1mfiihS861CZMYmhQfoQAAAA=",
+    "blurFile": "/work/sites/kh-global-tax-advisory-mobile-blur.webp",
+    "renditions": [
+      {
+        "width": 640,
+        "avif": "/work/sites/kh-global-tax-advisory-mobile-640.avif",
+        "webp": "/work/sites/kh-global-tax-advisory-mobile-640.webp"
+      }
+    ]
+  }
+}

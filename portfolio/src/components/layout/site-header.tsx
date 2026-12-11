@@ -1,5 +1,5 @@
 import * as Dialog from "@radix-ui/react-dialog";
-import { ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
+import { ArrowDownToLine, ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
 import { Link, useLocation } from "react-router";
 
 import { navigation, profile } from "~/content/site";
@@ -59,6 +59,15 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           </Link>
 
           <a
+            href={profile.cvPath}
+            download
+            className="text-muted hover:bg-surface hover:text-ink ml-1 hidden h-11 items-center gap-1.5 rounded-full px-3 text-[0.7rem] font-semibold tracking-[0.14em] uppercase transition-colors lg:inline-flex"
+          >
+            CV
+            <ArrowDownToLine className="size-3.5" aria-hidden="true" />
+          </a>
+
+          <a
             href={`${home}#contact`}
             className="btn btn-primary ml-2 hidden !min-h-11 sm:inline-flex"
           >
@@ -116,6 +125,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   </a>
                   <a href={profile.phoneHref} className="text-muted hover:text-ink block">
                     {profile.phone}
+                  </a>
+                  <a
+                    href={profile.cvPath}
+                    download
+                    className="text-muted hover:text-ink flex items-center gap-2"
+                  >
+                    {locale === "fr" ? "Télécharger le CV" : "Download CV"}
+                    <ArrowDownToLine className="size-3.5" aria-hidden="true" />
                   </a>
                   <Link
                     to={targetHref}

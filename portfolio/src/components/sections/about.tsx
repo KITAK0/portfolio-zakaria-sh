@@ -1,147 +1,145 @@
 import { ArrowDownToLine } from "lucide-react";
 
-import {
-  about,
-  capabilities,
-  education,
-  experience,
-  languages,
-  profile,
-  software,
-} from "~/content/site";
+import { about, education, experience, profile } from "~/content/site";
 import type { Locale } from "~/content/site";
 import { Section } from "~/components/ui/section";
 
+function AboutArtwork() {
+  return (
+    <svg
+      viewBox="0 0 640 800"
+      className="absolute inset-0 size-full"
+      preserveAspectRatio="xMidYMid slice"
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient id="about-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="var(--surface)" />
+          <stop offset="1" stopColor="var(--background)" />
+        </linearGradient>
+        <radialGradient id="about-glow" cx="0.72" cy="0.24" r="0.72">
+          <stop offset="0" stopColor="var(--signal)" stopOpacity="0.4" />
+          <stop offset="1" stopColor="var(--signal)" stopOpacity="0" />
+        </radialGradient>
+        <filter id="about-grain">
+          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" />
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="0.18" />
+          </feComponentTransfer>
+        </filter>
+      </defs>
+      <rect width="640" height="800" fill="url(#about-bg)" />
+      <rect width="640" height="800" fill="url(#about-glow)" />
+      <circle cx="468" cy="196" r="156" fill="none" stroke="var(--ink)" strokeOpacity="0.16" />
+      <circle cx="468" cy="196" r="112" fill="var(--signal)" fillOpacity="0.14" />
+      <circle cx="468" cy="196" r="4" fill="var(--signal)" />
+      <path
+        d="M-20 612 C 150 520, 330 700, 660 544"
+        fill="none"
+        stroke="var(--ink)"
+        strokeOpacity="0.22"
+        strokeWidth="1.5"
+      />
+      <path
+        d="M-20 648 C 170 560, 350 740, 660 584"
+        fill="none"
+        stroke="var(--ink)"
+        strokeOpacity="0.12"
+        strokeWidth="1"
+      />
+      <rect width="640" height="800" filter="url(#about-grain)" opacity="0.65" />
+    </svg>
+  );
+}
+
 export function About({ locale }: { locale: Locale }) {
   return (
-    <Section
-      id="about"
-      label={about.label[locale]}
-      title={about.title[locale]}
-      intro={about.paragraphs[0][locale]}
-    >
+    <Section id="about" label={about.label[locale]} title={about.title[locale]}>
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:gap-16">
-        <aside className="relative">
-          <div className="border-line bg-surface sticky top-24 border p-6 md:p-8">
-            <div className="border-line bg-background flex aspect-square items-end justify-between border p-5">
-              <span className="font-serif text-[clamp(5rem,14vw,10rem)] leading-[0.72] tracking-[-0.06em]">
-                ZS
-              </span>
-              <span className="text-muted text-right text-[0.62rem] leading-5 font-semibold tracking-[0.16em] uppercase">
-                {profile.role[locale]}
-                <br />
-                {profile.location[locale]}
+        <aside>
+          <div className="border-line bg-surface sticky top-24 border p-4 md:p-5">
+            <div className="border-line relative aspect-[4/5] overflow-hidden border">
+              <AboutArtwork />
+              <span className="relative z-10 flex h-full flex-col justify-between p-5">
+                <span className="text-muted text-[0.6rem] font-semibold tracking-[0.18em] uppercase">
+                  {profile.role[locale]}
+                </span>
+                <span className="font-serif text-[clamp(4.5rem,12vw,8rem)] leading-[0.7] tracking-[-0.06em]">
+                  ZS
+                </span>
               </span>
             </div>
-            <dl className="mt-5 space-y-3 text-sm">
-              <div className="border-line flex justify-between gap-4 border-b pb-3">
-                <dt className="text-muted">{locale === "fr" ? "Disponibilité" : "Availability"}</dt>
-                <dd className="text-right font-medium">{profile.availability[locale]}</dd>
+
+            <div className="mt-4 flex items-center justify-between gap-3">
+              <div>
+                <p className="text-[0.62rem] font-semibold tracking-[0.16em] uppercase">
+                  {profile.location[locale]}
+                </p>
+                <p className="text-muted mt-1 text-[0.62rem]">
+                  {profile.availability[locale]}
+                </p>
               </div>
-              <div className="border-line flex justify-between gap-4 border-b pb-3">
-                <dt className="text-muted">{locale === "fr" ? "Langues" : "Languages"}</dt>
-                <dd className="text-right font-medium">
-                  {languages.map((item) => item.name[locale]).join(" · ")}
-                </dd>
-              </div>
-              <div className="flex justify-between gap-4">
-                <dt className="text-muted">{locale === "fr" ? "Basé à" : "Based in"}</dt>
-                <dd className="text-right font-medium">{profile.location[locale]}</dd>
-              </div>
-            </dl>
-            <a href={profile.cvPath} download className="btn btn-secondary mt-6 w-full">
-              {locale === "fr" ? "Télécharger le CV" : "Download CV"}
-              <ArrowDownToLine className="size-3.5" aria-hidden="true" />
-            </a>
+              <a
+                href={profile.cvPath}
+                download
+                className="btn btn-secondary shrink-0 !min-h-10 !px-4 !text-[0.68rem]"
+              >
+                {locale === "fr" ? "CV" : "CV"}
+                <ArrowDownToLine className="size-3.5" aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </aside>
 
         <div>
-          <div className="max-w-2xl">
-            {about.paragraphs.slice(1).map((paragraph) => (
+          <div className="max-w-2xl space-y-4">
+            {about.paragraphs.map((paragraph) => (
               <p
                 key={paragraph.en}
-                className="text-muted text-sm leading-7 md:text-base md:leading-8"
+                className="text-muted text-base leading-8 md:text-lg md:leading-9"
               >
                 {paragraph[locale]}
               </p>
             ))}
           </div>
 
-          <div className="border-line bg-line mt-10 grid gap-px border sm:grid-cols-3">
-            {about.principles.map((principle) => (
-              <article key={principle.title.en} className="bg-background p-5">
-                <h3 className="text-sm font-semibold tracking-tight">{principle.title[locale]}</h3>
-                <p className="text-muted mt-2 text-xs leading-6">{principle.body[locale]}</p>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-12 grid gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+          <div className="mt-12 grid gap-10 md:grid-cols-2">
             <div>
               <p className="label">{locale === "fr" ? "Expérience" : "Experience"}</p>
-              <ol className="mt-5 space-y-6">
+              <ul className="mt-4 space-y-3">
                 {experience.map((item) => (
-                  <li key={`${item.company}-${item.period}`} className="border-line border-l pl-5">
-                    <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <h3 className="text-sm font-semibold">{item.role[locale]}</h3>
-                      <span className="text-muted text-[0.65rem] font-semibold tracking-[0.14em] uppercase">
-                        {item.period}
-                      </span>
+                  <li
+                    key={`${item.company}-${item.period}`}
+                    className="border-line flex items-baseline justify-between gap-4 border-b pb-3"
+                  >
+                    <div>
+                      <p className="text-sm font-medium">{item.role[locale]}</p>
+                      <p className="text-muted mt-0.5 text-xs">{item.company}</p>
                     </div>
-                    <p className="text-signal mt-0.5 text-xs font-medium tracking-[0.12em] uppercase">
-                      {item.company}
-                    </p>
-                    <p className="text-muted mt-2 text-sm leading-6">{item.details[locale]}</p>
+                    <span className="text-muted text-[0.65rem] font-semibold tracking-[0.12em]">
+                      {item.period}
+                    </span>
                   </li>
                 ))}
-              </ol>
+              </ul>
             </div>
 
-            <div className="space-y-8">
-              <div>
-                <p className="label">{locale === "fr" ? "Formation" : "Education"}</p>
-                <ul className="mt-5 space-y-4">
-                  {education.map((item) => (
-                    <li key={item.school} className="border-line border-b pb-3 last:border-0">
-                      <p className="text-sm leading-snug font-medium">{item.degree[locale]}</p>
-                      <p className="text-muted mt-1 text-xs">
-                        {item.school} · {item.period}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <p className="label">{locale === "fr" ? "Compétences" : "Capabilities"}</p>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {capabilities.map((capability) => (
-                    <li
-                      key={capability.en}
-                      className="border-line text-muted border px-2.5 py-1 text-[0.68rem] font-medium"
-                    >
-                      {capability[locale]}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <p className="label">{locale === "fr" ? "Outils" : "Software"}</p>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {software.map((tool) => (
-                    <li
-                      key={tool}
-                      className="border-line bg-surface text-ink border px-2.5 py-1 text-[0.68rem] font-medium"
-                    >
-                      {tool}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            <div>
+              <p className="label">{locale === "fr" ? "Formation" : "Education"}</p>
+              <ul className="mt-4 space-y-3">
+                {education.map((item) => (
+                  <li key={item.school} className="border-line border-b pb-3">
+                    <p className="text-sm leading-snug font-medium">{item.degree[locale]}</p>
+                    <p className="text-muted mt-0.5 text-xs">
+                      {item.school} · {item.period}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
+
         </div>
       </div>
     </Section>

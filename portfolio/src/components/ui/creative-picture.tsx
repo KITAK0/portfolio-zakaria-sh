@@ -1,5 +1,6 @@
 import campaignsManifest from "~/content/generated/campaigns.json";
 import creativesManifest from "~/content/generated/creatives.json";
+import sitesManifest from "~/content/generated/sites.json";
 import { cn } from "~/lib/cn";
 
 export type Rendition = {
@@ -20,6 +21,7 @@ export type GeneratedAsset = {
 
 const creativeAssets = creativesManifest as Record<string, GeneratedAsset>;
 const campaignAssets = campaignsManifest as Record<string, GeneratedAsset>;
+const siteAssets = sitesManifest as Record<string, GeneratedAsset>;
 
 type GeneratedPictureProps = {
   asset: GeneratedAsset | undefined;
@@ -76,7 +78,7 @@ export function GeneratedPicture({
         fetchPriority={priority ? "high" : "auto"}
         decoding="async"
         className={cn(
-          "bg-surface object-cover",
+          "bg-surface text-transparent object-cover select-none",
           fill ? "h-full w-full" : "h-auto w-full",
           className,
         )}
@@ -94,6 +96,10 @@ export function CreativePicture({ slug, ...props }: PictureBySlugProps) {
 
 export function CampaignPicture({ slug, ...props }: PictureBySlugProps) {
   return <GeneratedPicture asset={campaignAssets[slug]} {...props} />;
+}
+
+export function SitePicture({ slug, ...props }: PictureBySlugProps) {
+  return <GeneratedPicture asset={siteAssets[slug]} {...props} />;
 }
 
 export function creativeAsset(slug: string): GeneratedAsset | undefined {

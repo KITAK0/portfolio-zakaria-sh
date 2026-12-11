@@ -36,6 +36,8 @@ type ImageSet = {
   publicPath: string;
   manifestPath: string;
   widths: readonly number[];
+  avifQuality?: number;
+  webpQuality?: number;
 };
 
 const imageSets: ImageSet[] = [
@@ -54,6 +56,16 @@ const imageSets: ImageSet[] = [
     publicPath: "/work/campaigns",
     manifestPath: path.join(root, "src/content/generated/campaigns.json"),
     widths: [400, 800, 1200],
+  },
+  {
+    label: "sites",
+    sourceDir: path.join(root, "design-sources/screens"),
+    outputDir: path.join(root, "public/work/sites"),
+    publicPath: "/work/sites",
+    manifestPath: path.join(root, "src/content/generated/sites.json"),
+    widths: [640, 1280],
+    avifQuality: 45,
+    webpQuality: 74,
   },
 ];
 
@@ -106,14 +118,14 @@ async function optimizeImage(set: ImageSet, file: string): Promise<GeneratedAsse
     if (!(await isFresh(source, [avifPath]))) {
       await sharp(source)
         .resize({ width, withoutEnlargement: true })
-        .avif({ quality: 52, effort: 5 })
+        .avif({ quality: set.avifQuality ?? 52, effort: 5 })
         .toFile(avifPath);
     }
 
     if (!(await isFresh(source, [webpPath]))) {
       await sharp(source)
         .resize({ width, withoutEnlargement: true })
-        .webp({ quality: 78, effort: 5 })
+        .webp({ quality: set.webpQuality ?? 78, effort: 5 })
         .toFile(webpPath);
     }
 

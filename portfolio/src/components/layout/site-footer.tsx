@@ -66,10 +66,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         </div>
 
         <div className="border-line text-muted mt-16 flex flex-col gap-3 border-t pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {year} {profile.name}.{" "}
-            {locale === "fr" ? "Tous droits réservés." : "All rights reserved."}
-          </p>
+          <p>© {year} {profile.name}</p>
           <Link to={home} className="hover:text-ink tracking-[0.14em] uppercase">
             {locale === "fr" ? "Retour en haut" : "Back to top"}
           </Link>

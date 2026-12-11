@@ -89,14 +89,78 @@ test.describe("home page", () => {
 
   test("exposes the creative section in both languages", async ({ page }) => {
     await page.goto("/");
-    await expect(
-      page.getByRole("heading", { name: "The work that lives in the feed." }),
-    ).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Feed-ready creative." })).toBeVisible();
 
     await page.goto("/fr");
-    await expect(
-      page.getByRole("heading", { name: "Le travail qui vit dans le feed." }),
-    ).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Créations pour le feed." })).toBeVisible();
+  });
+
+  test("shows the four selected projects linked to their pages", async ({ page }) => {
+    await page.goto("/");
+    const work = page.locator("#work");
+    await expect(work.getByRole("link")).toHaveCount(4);
+    for (const [name, href] of [
+      ["Italset", "/work/italset"],
+      ["Chez Massimo", "/work/chez-massimo"],
+      ["KH Global Tax Advisory", "/work/kh-global-tax-advisory"],
+      ["MorHolidays", "/work/morholidays"],
+    ] as const) {
+      await expect(work.getByRole("link", { name: new RegExp(name, "i") })).toHaveAttribute(
+        "href",
+        href,
+      );
+    }
+  });
+
+  test("never exposes internal status notes", async ({ page }) => {
+    for (const path of ["/", "/fr", "/work/italset", "/fr/work/morholidays"]) {
+      await page.goto(path);
+      await expect(page.locator("body")).not.toContainText(/TODO|Confirm |being confirmed/i);
+    }
+  });
+
+  test("serves the CV as a downloadable PDF", async ({ page, request }) => {
+    await page.goto("/");
+    const link = page.getByRole("link", { name: /^CV$|Download CV|Télécharger le CV/ }).first();
+    await expect(link).toHaveAttribute("href", "/Zakaria-Souhar-CV.pdf");
+    await expect(link).toHaveAttribute("download", "");
+
+    const response = await request.get("/Zakaria-Souhar-CV.pdf");
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toContain("application/pdf");
+  });
+
+  test("renders every project page with a live link in both languages", async ({ page }) => {
+    for (const slug of ["italset", "chez-massimo", "kh-global-tax-advisory", "morholidays"]) {
+      for (const path of [`/work/${slug}`, `/fr/work/${slug}`]) {
+        const response = await page.goto(path);
+        expect(response?.status()).toBe(200);
+        await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      }
+    }
+
+    await page.goto("/work/italset");
+    const live = page.getByRole("link", { name: "Visit live site" });
+    await expect(live).toHaveAttribute("href", "https://italset.ma/");
+    await expect(live).toHaveAttribute("target", "_blank");
+    await expect(live).toHaveAttribute("rel", "noopener noreferrer");
+  });
+
+  test("loads the home page and project pages without console errors", async ({ page }) => {
+    const errors: string[] = [];
+    page.on("console", (message) => {
+      if (message.type() === "error") errors.push(message.text());
+    });
+    page.on("pageerror", (error) => errors.push(String(error)));
+
+    await page.goto("/", { waitUntil: "networkidle" });
+    await page.getByTestId("creative-thumbnail").first().scrollIntoViewIfNeeded();
+    await page.getByTestId("creative-thumbnail").first().click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await page.goto("/work/chez-massimo", { waitUntil: "networkidle" });
+
+    expect(errors).toEqual([]);
   });
 
   test("renders the published case study in both languages without axe violations", async ({

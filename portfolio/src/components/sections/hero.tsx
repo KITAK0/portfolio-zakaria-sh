@@ -35,15 +35,6 @@ export function Hero({ locale }: { locale: Locale }) {
               <ArrowUpRight className="size-3.5" aria-hidden="true" />
             </a>
           </div>
-
-          <ul className="border-line text-muted mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t pt-5 text-xs font-medium tracking-[0.14em] uppercase">
-            {hero.proof.map((item) => (
-              <li key={item.en} className="flex items-center gap-2">
-                <span className="bg-signal inline-block size-1 rounded-full" aria-hidden="true" />
-                {item[locale]}
-              </li>
-            ))}
-          </ul>
         </div>
 
         <div className="relative mx-auto w-full max-w-md lg:mr-0">
@@ -59,15 +50,10 @@ export function Hero({ locale }: { locale: Locale }) {
               priority
             />
             <figcaption className="border-line bg-raised text-muted flex items-center justify-between gap-4 border-t px-4 py-3 text-[0.65rem] font-semibold tracking-[0.14em] uppercase">
-              <span>MorHolidays · {feature?.title[locale]}</span>
+              <span>MorHolidays</span>
               <span className="text-signal">01</span>
             </figcaption>
           </figure>
-          <p className="mt-4 font-serif text-2xl leading-tight tracking-tight">
-            {locale === "fr"
-              ? "Des campagnes qui rendent une marque reconnaissable."
-              : "Campaigns that make a brand recognisable."}
-          </p>
         </div>
       </div>
 

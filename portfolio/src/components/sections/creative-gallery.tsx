@@ -3,12 +3,7 @@ import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useMemo, useRef, useState } from "react";
 
-import {
-  creativeCategories,
-  creatives,
-  type Creative,
-  type CreativeCategory,
-} from "~/content/site";
+import { creativeCategories, creatives, type CreativeCategory } from "~/content/site";
 import type { Locale } from "~/content/site";
 import { CreativePicture } from "~/components/ui/creative-picture";
 import { Section } from "~/components/ui/section";
@@ -61,14 +56,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
     <Section
       id="creatives"
       label={locale === "fr" ? "Créations" : "Creative work"}
-      title={
-        locale === "fr" ? "Le travail qui vit dans le feed." : "The work that lives in the feed."
-      }
-      intro={
-        locale === "fr"
-          ? "Une sélection de créations sociales conçues pour MorHolidays. Filtrez par région, puis ouvrez une création pour la voir en grand."
-          : "A selection of social creatives made for MorHolidays. Filter by region, then open a creative to see it full size."
-      }
+      title={locale === "fr" ? "Créations pour le feed." : "Feed-ready creative."}
     >
       <div
         className="mb-8 flex flex-wrap gap-2"
@@ -119,13 +107,13 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
               onClick={() => setActiveIndex(index)}
               data-testid="creative-thumbnail"
               aria-haspopup="dialog"
+              aria-label={`${locale === "fr" ? "Ouvrir" : "Open"} ${creative.title[locale]}`}
               className="group border-line bg-raised mb-4 block w-full break-inside-avoid overflow-hidden border text-left"
             >
               <motion.div
                 layoutId={`creative-${creative.slug}`}
                 className="relative aspect-square overflow-hidden"
               >
-                <span className="sr-only">{locale === "fr" ? "Ouvrir" : "Open"} </span>
                 <CreativePicture
                   slug={creative.slug}
                   alt={creative.alt[locale]}
@@ -135,12 +123,7 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
                 />
               </motion.div>
               <div className="flex items-center justify-between gap-3 px-3 py-3">
-                <div>
-                  <p className="text-muted text-[0.6rem] font-semibold tracking-[0.14em] uppercase">
-                    {creative.client} · {categoryLabel(creative.category, locale)}
-                  </p>
-                  <p className="mt-1 text-sm leading-tight font-medium">{creative.title[locale]}</p>
-                </div>
+                <p className="text-sm leading-tight font-medium">{creative.title[locale]}</p>
                 <ArrowRight
                   className="text-muted size-4 shrink-0 transition-transform motion-safe:group-hover:translate-x-1"
                   aria-hidden="true"
@@ -150,12 +133,6 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
           ))}
         </AnimatePresence>
       </div>
-
-      <p className="text-muted mt-6 text-xs">
-        {locale === "fr"
-          ? "Cliquez sur une création pour l'ouvrir. Utilisez les flèches du clavier ou balayez sur mobile pour naviguer."
-          : "Click a creative to open it. Use the arrow keys or swipe on mobile to navigate."}
-      </p>
 
       <Dialog.Root
         open={active !== null}
@@ -252,9 +229,11 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
               <p className="font-serif text-2xl leading-tight tracking-tight md:text-3xl">
                 {active?.title[locale]}
               </p>
-              <p className="text-background/60 mt-1 text-xs">
-                {active ? creativeCaption(active, locale) : ""}
-              </p>
+              {active ? (
+                <p className="text-background/60 mt-1 text-xs">
+                  {active.client} · {categoryLabel(active.category, locale)}
+                </p>
+              ) : null}
             </div>
           </Dialog.Content>
         </Dialog.Portal>
@@ -263,14 +242,3 @@ export function CreativeGallery({ locale }: { locale: Locale }) {
   );
 }
 
-function creativeCaption(creative: Creative, locale: Locale) {
-  const platform = creative.platform.value?.[locale];
-  const year = creative.year.value;
-  const role = creative.role.value?.[locale];
-  const details = [platform, year, role].filter(Boolean);
-  return details.length > 0
-    ? details.join(" · ")
-    : locale === "fr"
-      ? "Détails de production à confirmer."
-      : "Production details to be confirmed.";
-}

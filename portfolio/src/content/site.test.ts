@@ -38,9 +38,24 @@ describe("content model", () => {
     }
   });
 
-  it("publishes only the confirmed MorHolidays case study", () => {
-    expect(publishedCaseStudies().map((study) => study.slug)).toEqual(["morholidays"]);
+  it("publishes the four featured projects", () => {
+    expect(publishedCaseStudies().map((study) => study.slug)).toEqual([
+      "italset",
+      "chez-massimo",
+      "kh-global-tax-advisory",
+      "morholidays",
+    ]);
     expect(caseStudies).toHaveLength(4);
+  });
+
+  it("publishes live URLs and screenshots for the three website projects", () => {
+    for (const study of caseStudies.filter((item) => item.slug !== "morholidays")) {
+      expect(study.liveUrl.status).toBe("confirmed");
+      expect(study.liveUrl.value).toMatch(/^https:\/\//);
+      expect(study.screens?.desktop).toBeTruthy();
+      expect(study.screens?.mobile).toBeTruthy();
+      expect(study.screens?.full).toBeTruthy();
+    }
   });
 
   it("builds locale paths without duplicating the French prefix", () => {

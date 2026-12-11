@@ -156,3 +156,22 @@
 .btn-secondary:hover {
   border-color: var(--ink);
 }
+
+/* Hover-scrolling website preview inside a fixed browser frame. */
+.site-scroll {
+  transform: translateY(0);
+  transition: transform 9s cubic-bezier(0.33, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.group:hover .site-scroll {
+  transform: translateY(min(0px, calc(-100% + 100cqh)));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-scroll,
+  .group:hover .site-scroll {
+    transform: none;
+    transition: none;
+  }
+}

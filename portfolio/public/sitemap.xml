@@ -17,6 +17,54 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr"/>
   </url>
   <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/work/italset</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/italset"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/italset"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/italset</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/italset"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/italset"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/work/chez-massimo</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/chez-massimo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/chez-massimo"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/chez-massimo</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/chez-massimo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/chez-massimo"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/work/kh-global-tax-advisory</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/kh-global-tax-advisory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/kh-global-tax-advisory"/>
+  </url>
+  <url>
+    <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/kh-global-tax-advisory</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio-zakaria-sh-3z1z.vercel.app/work/kh-global-tax-advisory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portfolio-zakaria-sh-3z1z.vercel.app/fr/work/kh-global-tax-advisory"/>
+  </url>
+  <url>
     <loc>https://portfolio-zakaria-sh-3z1z.vercel.app/work/morholidays</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
